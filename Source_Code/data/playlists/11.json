@@ -1,0 +1,29 @@
+{
+  "id": 11,
+  "name": "Âu Mỹ khác Playlist",
+  "createdAt": "2026-02-06T22:28:13",
+  "updatedAt": "2026-02-06T22:28:13",
+  "songs": [
+    { "id": 7, "filePath": "/home/phadming/Music/Music/Music/Nothing's Gonna Change My Love For You.mp3", "fileName": "Nothing's Gonna Change My Love For You.mp3", "title": "Nothing's Gonna Change My Love For You", "artist": "Westlife", "album": "NhacCuaTui.com", "duration": 229 },
+    { "id": 39, "filePath": "/home/phadming/Music/Music/Rap/ANH ĐÃ LÀM GÌ ĐÂU.mp3", "fileName": "ANH ĐÃ LÀM GÌ ĐÂU.mp3", "title": "Anh Đã Làm Gì Đâu (Feat. Nhật Hoàng & Thùy Chi)", "artist": "RAP VIỆT", "album": "Anh Đã Làm Gì Đâu (Feat. Nhật Hoàng & Thùy Chi)", "duration": 297 },
+    { "id": 51, "filePath": "/home/phadming/Music/Music/Rap/Sài Gòn ơi.mp3", "fileName": "Sài Gòn ơi.mp3", "title": "Sài Gòn Ơi", "artist": "Obito & Shiki", "album": "Sài Gòn Ơi", "duration": 188 },
+    { "id": 53, "filePath": "/home/phadming/Music/Music/Rap/Hà Nội.mp3", "fileName": "Hà Nội.mp3", "title": "Hà Nội", "artist": "Obito, Shiki & VSTRA", "album": "Hà Nội", "duration": 165 },
+    { "id": 55, "filePath": "/home/phadming/Music/Music/Rap/Đầu Đường Xó Chợ.mp3", "fileName": "Đầu Đường Xó Chợ.mp3", "title": "Đầu Đường Xó Chợ", "artist": "Obito, Shiki & Lăng LD", "album": "Đầu Đường Xó Chợ", "duration": 184 },
+    { "id": 57, "filePath": "/home/phadming/Music/Music/Rap/Chơi Như Tụi Mỹ.mp3", "fileName": "Chơi Như Tụi Mỹ.mp3", "title": "Chơi Như Tụi Mỹ", "artist": "Andree Right Hand", "album": "Chơi Như Tụi Mỹ", "duration": 160 },
+    { "id": 67, "filePath": "/home/phadming/Music/Music/Rap/Dân Chơi Sao Phải Khóc.mp3", "fileName": "Dân Chơi Sao Phải Khóc.mp3", "title": "Dân Chơi Sao Phải Khóc", "artist": "Andree Right Hand, RHYDER, WOKEUP", "album": "Dân Chơi Sao Phải Khóc", "duration": 210 },
+    { "id": 68, "filePath": "/home/phadming/Music/Music/Rap/Khi Cơn Mơ Dần Phai.mp3", "fileName": "Khi Cơn Mơ Dần Phai.mp3", "title": "Khi Cơn Mơ Dần Phai (Feat. Tez & Myra Trần)", "artist": "RAP VIỆT", "album": "Khi Cơn Mơ Dần Phai (Feat. Tez & Myra Trần)", "duration": 195 },
+    { "id": 69, "filePath": "/home/phadming/Music/Music/Rap/Ghé Qua.mp3", "fileName": "Ghé Qua.mp3", "title": "Ghé Qua", "artist": "PC, Dick & tofutns", "album": "Ghé Qua", "duration": 237 },
+    { "id": 78, "filePath": "/home/phadming/Music/Music/Rap/Anh Là Ai_.mp3", "fileName": "Anh Là Ai_.mp3", "title": "Anh Là Ai? (Feat. Dick, Dt & Umie)", "artist": "RAP VIỆT", "album": "Anh Là Ai? (Feat. Dick, Dt & Umie)", "duration": 223 },
+    { "id": 84, "filePath": "/home/phadming/Music/Music/Rap/Hẹn Gặp Em Dưới Ánh Trăng.mp3", "fileName": "Hẹn Gặp Em Dưới Ánh Trăng.mp3", "title": "Hẹn Gặp Em Dưới Ánh Trăng", "artist": "MANBO, HIEUTHUHAI, HURRYKNG", "album": "Hẹn Gặp Em Dưới Ánh Trăng", "duration": 219 },
+    { "id": 96, "filePath": "/home/phadming/Music/Music/Rap/Simple Love.mp3", "fileName": "Simple Love.mp3", "title": "Simple Love", "artist": "Obito, Seachains", "album": "Simple Love", "duration": 213 },
+    { "id": 98, "filePath": "/home/phadming/Music/Music/Rap/LƯỚT TRÊN CON SÓNG.mp3", "fileName": "LƯỚT TRÊN CON SÓNG.mp3", "title": "Lướt Trên Con Sóng (Feat. Dangrangto)", "artist": "RAP VIỆT", "album": "Lướt Trên Con Sóng (Feat. Dangrangto)", "duration": 251 },
+    { "id": 99, "filePath": "/home/phadming/Music/Music/Rap/QUA TỪNG KHUNG HÌNH.mp3", "fileName": "QUA TỪNG KHUNG HÌNH.mp3", "title": "Qua Từng Khung Hình (Feat. Hustlang Robber & Ngắn)", "artist": "RAP VIỆT", "album": "Qua Từng Khung Hình (Feat. Hustlang Robber & Ngắn)", "duration": 240 },
+    { "id": 100, "filePath": "/home/phadming/Music/Music/Rap/Nấu ăn cho em.mp3", "fileName": "Nấu ăn cho em.mp3", "title": "Nấu Ăn Cho Em", "artist": "Đen", "album": "Nấu Ăn Cho Em", "duration": 241 },
+    { "id": 110, "filePath": "/home/phadming/Music/Music/Rap/Nụ hôn Bisou.mp3", "fileName": "Nụ hôn Bisou.mp3", "title": "Nụ Hôn Bisou", "artist": "Lãng", "album": "Nụ Hôn Bisou", "duration": 156 },
+    { "id": 115, "filePath": "/home/phadming/Music/Music/Rap/NGỰA Ô.mp3", "fileName": "NGỰA Ô.mp3", "title": "Ngựa Ô", "artist": "Dangrangto, TeuYungBoy, DONAL", "album": "Ngựa Ô", "duration": 215 },
+    { "id": 117, "filePath": "/home/phadming/Music/Music/Rap/Đánh Đổi.mp3", "fileName": "Đánh Đổi.mp3", "title": "Đánh Đổi", "artist": "Obito, Shiki & RPT MCK", "album": "Đánh Đổi", "duration": 227 },
+    { "id": 118, "filePath": "/home/phadming/Music/Music/Rap/Chịu Cách Mình Nói Thua.mp3", "fileName": "Chịu Cách Mình Nói Thua.mp3", "title": "Chịu Cách Mình Nói Thua", "artist": "RHYDER, Coolkid, BAN", "album": "Chịu Cách Mình Nói Thua", "duration": 181 },
+    { "id": 120, "filePath": "/home/phadming/Music/Music/Rap/Bạn Đời.mp3", "fileName": "Bạn Đời.mp3", "title": "Bạn Đời (Feat. Gducky)", "artist": "Karik", "album": "Bạn Đời (Feat. Gducky)", "duration": 301 },
+    { "id": 134, "filePath": "/home/phadming/Music/Music/Rap/ĐÂU PHẢI VỢ ANH.mp3", "fileName": "ĐÂU PHẢI VỢ ANH.mp3", "title": "Đâu Phải Vợ Anh  (Feat. Dangrangto)", "artist": "RAP VIỆT", "album": "Đâu Phải Vợ Anh  (Feat. Dangrangto)", "duration": 184 }
+  ]
+}

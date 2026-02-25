@@ -1,0 +1,16 @@
+{
+  "id": 9,
+  "name": "JustaTee Playlist",
+  "createdAt": "2026-02-05T09:51:15",
+  "updatedAt": "2026-02-05T09:51:15",
+  "songs": [
+    { "id": 38, "filePath": "/home/phadming/Music/Music/Rap/Làm Gì Phải Hốt.mp3", "fileName": "Làm Gì Phải Hốt.mp3", "title": "Làm Gì Phải Hốt", "artist": "Hoàng Thùy Linh, JustaTee & Đen", "album": "Làm Gì Phải Hốt", "duration": 189 },
+    { "id": 43, "filePath": "/home/phadming/Music/Music/Rap/She Neva Knows.mp3", "fileName": "She Neva Knows.mp3", "title": "She Neva Knows (Original Version) ", "artist": "JustaTee", "album": "NhacCuaTui.Com", "duration": 289 },
+    { "id": 50, "filePath": "/home/phadming/Music/Music/Rap/Crying Over You.mp3", "fileName": "Crying Over You.mp3", "title": "Crying Over You", "artist": "JustaTee & Binz", "album": "Crying Over You", "duration": 342 },
+    { "id": 58, "filePath": "/home/phadming/Music/Music/Rap/2AM.mp3", "fileName": "2AM.mp3", "title": "2am (Feat. Bigdaddy)", "artist": "JustaTee", "album": "2am (Feat. Bigdaddy)", "duration": 258 },
+    { "id": 63, "filePath": "/home/phadming/Music/Music/Rap/Trở Về.mp3", "fileName": "Trở Về.mp3", "title": "Trở Về", "artist": "Wxrdie, Justatee", "album": "Trở Về", "duration": 194 },
+    { "id": 81, "filePath": "/home/phadming/Music/Music/Rap/In Love.mp3", "fileName": "In Love.mp3", "title": "In Love", "artist": "Low G, JustaTee", "album": "NhacCuaTui.com", "duration": 200 },
+    { "id": 107, "filePath": "/home/phadming/Music/Music/Rap/Cơn Mưa Cuối.mp3", "fileName": "Cơn Mưa Cuối.mp3", "title": "Cơn Mưa Cuối", "artist": "JustaTee & Binz", "album": "Cơn Mưa Cuối", "duration": 324 },
+    { "id": 133, "filePath": "/home/phadming/Music/Music/Rap/Xin Anh Đừng.mp3", "fileName": "Xin Anh Đừng.mp3", "title": "Xin Anh Đừng", "artist": "JustaTee, LK & Emily", "album": "Xin Anh Đừng", "duration": 232 }
+  ]
+}

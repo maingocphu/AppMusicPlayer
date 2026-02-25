@@ -1,0 +1,593 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram name="Page-1" id="8U7oA9ueqKjK6iih51GG">
+    <mxGraphModel dx="4168" dy="2504" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-151" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" value="Service" vertex="1">
+          <mxGeometry height="129" width="218" x="2151" y="729" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-152" parent="rgM3wcsXimKzjkuCBhIB-151" style="whiteSpace=wrap;strokeWidth=2;" value="AudioEngine" vertex="1">
+          <mxGeometry height="54" width="148" x="43" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-153" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" value="Model" vertex="1">
+          <mxGeometry height="129" width="231" x="2144" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-154" parent="rgM3wcsXimKzjkuCBhIB-153" style="whiteSpace=wrap;strokeWidth=2;" value="PlaybackState" vertex="1">
+          <mxGeometry height="54" width="161" x="43" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-155" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" value="Controller" vertex="1">
+          <mxGeometry height="129" width="714" x="1380" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-156" parent="rgM3wcsXimKzjkuCBhIB-155" style="whiteSpace=wrap;strokeWidth=2;" value="PlaybackController" vertex="1">
+          <mxGeometry height="54" width="196" x="43" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-157" parent="rgM3wcsXimKzjkuCBhIB-155" style="whiteSpace=wrap;strokeWidth=2;" value="QueueController" vertex="1">
+          <mxGeometry height="54" width="178" x="289" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-158" parent="rgM3wcsXimKzjkuCBhIB-155" style="whiteSpace=wrap;strokeWidth=2;" value="HistoryManager" vertex="1">
+          <mxGeometry height="54" width="170" x="517" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-159" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" value="View" vertex="1">
+          <mxGeometry height="129" width="680" x="650" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-160" parent="rgM3wcsXimKzjkuCBhIB-159" style="whiteSpace=wrap;strokeWidth=2;" value="PlayerControlBar" vertex="1">
+          <mxGeometry height="54" width="181" x="43" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-161" parent="rgM3wcsXimKzjkuCBhIB-159" style="whiteSpace=wrap;strokeWidth=2;" value="QueueWindow" vertex="1">
+          <mxGeometry height="54" width="162" x="274" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-162" parent="rgM3wcsXimKzjkuCBhIB-159" style="whiteSpace=wrap;strokeWidth=2;" value="HistoryWindow" vertex="1">
+          <mxGeometry height="54" width="167" x="486" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-163" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-159" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-155" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-164" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-155" style="curved=1;startArrow=none;endArrow=block;exitX=0.89;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-153" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2119" y="615" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-165" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-155" style="curved=1;startArrow=none;endArrow=block;exitX=0.89;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-151" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2119" y="794" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-166" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=31.11111111111111;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="PlayerControlBar" vertex="1">
+          <mxGeometry height="287.1111111111111" width="472" x="1358" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-167" parent="rgM3wcsXimKzjkuCBhIB-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-shared_ptr&lt;PlaybackController&gt; playbackController_" vertex="1">
+          <mxGeometry height="31" width="472" y="31.11111111111111" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-168" parent="rgM3wcsXimKzjkuCBhIB-166" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="472" y="62.111111111111114" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-169" parent="rgM3wcsXimKzjkuCBhIB-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+render()" vertex="1">
+          <mxGeometry height="31" width="472" y="70.11111111111111" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-170" parent="rgM3wcsXimKzjkuCBhIB-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setPlaybackState(PlaybackState)" vertex="1">
+          <mxGeometry height="31" width="472" y="101.11111111111111" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-171" parent="rgM3wcsXimKzjkuCBhIB-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setOnPlayPause(callback)" vertex="1">
+          <mxGeometry height="31" width="472" y="132.11111111111111" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-172" parent="rgM3wcsXimKzjkuCBhIB-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setOnNext(callback)" vertex="1">
+          <mxGeometry height="31" width="472" y="163.11111111111111" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-173" parent="rgM3wcsXimKzjkuCBhIB-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setOnPrevious(callback)" vertex="1">
+          <mxGeometry height="31" width="472" y="194.11111111111111" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-174" parent="rgM3wcsXimKzjkuCBhIB-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setOnSeek(callback)" vertex="1">
+          <mxGeometry height="31" width="472" y="225.11111111111111" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-175" parent="rgM3wcsXimKzjkuCBhIB-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setOnVolumeChange(callback)" vertex="1">
+          <mxGeometry height="31" width="472" y="256.1111111111111" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-176" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36.8;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="QueueWindow" vertex="1">
+          <mxGeometry height="192.8" width="426" x="2320" y="928" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-177" parent="rgM3wcsXimKzjkuCBhIB-176" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-shared_ptr&lt;QueueController&gt; queueController_" vertex="1">
+          <mxGeometry height="37" width="426" y="36.8" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-178" parent="rgM3wcsXimKzjkuCBhIB-176" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="426" y="73.8" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-179" parent="rgM3wcsXimKzjkuCBhIB-176" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+render()" vertex="1">
+          <mxGeometry height="37" width="426" y="81.8" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-180" parent="rgM3wcsXimKzjkuCBhIB-176" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setQueue(vector)" vertex="1">
+          <mxGeometry height="37" width="426" y="118.8" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-181" parent="rgM3wcsXimKzjkuCBhIB-176" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setCurrentIndex(int)" vertex="1">
+          <mxGeometry height="37" width="426" y="155.8" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-182" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40.57142857142857;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="HistoryWindow" vertex="1">
+          <mxGeometry height="130.57142857142856" width="218" x="2087" y="1563" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-183" parent="rgM3wcsXimKzjkuCBhIB-182" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="218" y="40.57142857142857" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-184" parent="rgM3wcsXimKzjkuCBhIB-182" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+render()" vertex="1">
+          <mxGeometry height="41" width="218" y="48.57142857142857" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-185" parent="rgM3wcsXimKzjkuCBhIB-182" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setHistory(vector)" vertex="1">
+          <mxGeometry height="41" width="218" y="89.57142857142857" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-186" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26.666666666666668;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="PlaybackController" vertex="1">
+          <mxGeometry height="655.6666666666667" width="442" x="1373" y="1314" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-187" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-shared_ptr&lt;IMediaPlayerService&gt; mediaEngine_" vertex="1">
+          <mxGeometry height="27" width="442" y="26.666666666666668" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-188" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-shared_ptr&lt;HistoryManager&gt; historyManager_" vertex="1">
+          <mxGeometry height="27" width="442" y="53.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-189" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-PlaybackState state_" vertex="1">
+          <mxGeometry height="27" width="442" y="80.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-190" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-mutex mutex_" vertex="1">
+          <mxGeometry height="27" width="442" y="107.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-191" parent="rgM3wcsXimKzjkuCBhIB-186" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="442" y="134.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-192" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+initialize() : bool" vertex="1">
+          <mxGeometry height="27" width="442" y="142.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-193" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+shutdown()" vertex="1">
+          <mxGeometry height="27" width="442" y="169.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-194" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+playSong(FileDTO) : bool" vertex="1">
+          <mxGeometry height="27" width="442" y="196.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-195" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+play()" vertex="1">
+          <mxGeometry height="27" width="442" y="223.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-196" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+pause()" vertex="1">
+          <mxGeometry height="27" width="442" y="250.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-197" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+stop()" vertex="1">
+          <mxGeometry height="27" width="442" y="277.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-198" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+togglePlayPause()" vertex="1">
+          <mxGeometry height="27" width="442" y="304.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-199" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+seek(int)" vertex="1">
+          <mxGeometry height="27" width="442" y="331.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-200" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+seekRelative(int)" vertex="1">
+          <mxGeometry height="27" width="442" y="358.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-201" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+seekPercent(float)" vertex="1">
+          <mxGeometry height="27" width="442" y="385.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-202" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setVolume(int)" vertex="1">
+          <mxGeometry height="27" width="442" y="412.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-203" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+volumeUp(int)" vertex="1">
+          <mxGeometry height="27" width="442" y="439.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-204" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+volumeDown(int)" vertex="1">
+          <mxGeometry height="27" width="442" y="466.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-205" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+toggleMute()" vertex="1">
+          <mxGeometry height="27" width="442" y="493.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-206" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getState() : PlaybackState" vertex="1">
+          <mxGeometry height="27" width="442" y="520.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-207" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getCurrentSong() : FileDTO" vertex="1">
+          <mxGeometry height="27" width="442" y="547.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-208" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+isPlaying() : bool" vertex="1">
+          <mxGeometry height="27" width="442" y="574.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-209" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setOnStateChanged(callback)" vertex="1">
+          <mxGeometry height="27" width="442" y="601.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-210" parent="rgM3wcsXimKzjkuCBhIB-186" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setOnSongEnded(callback)" vertex="1">
+          <mxGeometry height="27" width="442" y="628.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-211" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26.133333333333333;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="QueueController" vertex="1">
+          <mxGeometry height="788.1333333333333" width="323" x="2372" y="1242" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-212" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-vector&lt;FileDTO&gt; originalQueue_" vertex="1">
+          <mxGeometry height="26" width="323" y="26.133333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-213" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-vector&lt;int&gt; shuffleMap_" vertex="1">
+          <mxGeometry height="26" width="323" y="52.13333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-214" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-vector&lt;FileDTO&gt; loopCache_" vertex="1">
+          <mxGeometry height="26" width="323" y="78.13333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-215" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-int currentIndex_" vertex="1">
+          <mxGeometry height="26" width="323" y="104.13333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-216" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-ShuffleMode shuffleMode_" vertex="1">
+          <mxGeometry height="26" width="323" y="130.13333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-217" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-RepeatMode repeatMode_" vertex="1">
+          <mxGeometry height="26" width="323" y="156.13333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-218" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-mutex mutex_" vertex="1">
+          <mxGeometry height="26" width="323" y="182.13333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-219" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-mt19937 rng_" vertex="1">
+          <mxGeometry height="26" width="323" y="208.13333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-220" parent="rgM3wcsXimKzjkuCBhIB-211" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="323" y="234.13333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-221" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setQueue(vector, int)" vertex="1">
+          <mxGeometry height="26" width="323" y="242.13333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-222" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+addToQueue(FileDTO)" vertex="1">
+          <mxGeometry height="26" width="323" y="268.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-223" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+playNext(FileDTO)" vertex="1">
+          <mxGeometry height="26" width="323" y="294.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-224" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+playAndMoveToTop(FileDTO)" vertex="1">
+          <mxGeometry height="26" width="323" y="320.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-225" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+removeFromQueue(int) : bool" vertex="1">
+          <mxGeometry height="26" width="323" y="346.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-226" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+clearQueue()" vertex="1">
+          <mxGeometry height="26" width="323" y="372.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-227" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+moveInQueue(int, int) : bool" vertex="1">
+          <mxGeometry height="26" width="323" y="398.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-228" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+next() : FileDTO" vertex="1">
+          <mxGeometry height="26" width="323" y="424.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-229" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+previous() : FileDTO" vertex="1">
+          <mxGeometry height="26" width="323" y="450.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-230" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+jumpTo(int) : FileDTO" vertex="1">
+          <mxGeometry height="26" width="323" y="476.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-231" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setShuffle(bool)" vertex="1">
+          <mxGeometry height="26" width="323" y="502.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-232" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+toggleShuffle()" vertex="1">
+          <mxGeometry height="26" width="323" y="528.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-233" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getShuffleMode() : ShuffleMode" vertex="1">
+          <mxGeometry height="26" width="323" y="554.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-234" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setRepeatMode(RepeatMode)" vertex="1">
+          <mxGeometry height="26" width="323" y="580.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-235" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+cycleRepeatMode()" vertex="1">
+          <mxGeometry height="26" width="323" y="606.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-236" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getRepeatMode() : RepeatMode" vertex="1">
+          <mxGeometry height="26" width="323" y="632.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-237" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getQueue() : vector" vertex="1">
+          <mxGeometry height="26" width="323" y="658.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-238" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getCurrentIndex() : int" vertex="1">
+          <mxGeometry height="26" width="323" y="684.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-239" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+hasNext() : bool" vertex="1">
+          <mxGeometry height="26" width="323" y="710.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-240" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+hasPrevious() : bool" vertex="1">
+          <mxGeometry height="26" width="323" y="736.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-241" parent="rgM3wcsXimKzjkuCBhIB-211" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+onSongEnded()" vertex="1">
+          <mxGeometry height="26" width="323" y="762.1333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-242" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=29.818181818181817;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="HistoryManager" vertex="1">
+          <mxGeometry height="337.8181818181818" width="466" x="1551" y="2252" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-243" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-shared_ptr&lt;IPersistenceService&gt; persistenceService_" vertex="1">
+          <mxGeometry height="30" width="466" y="29.818181818181817" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-244" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-deque&lt;FileDTO&gt; historyStack_" vertex="1">
+          <mxGeometry height="30" width="466" y="59.81818181818181" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-245" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-mutex mutex_" vertex="1">
+          <mxGeometry height="30" width="466" y="89.81818181818181" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-246" parent="rgM3wcsXimKzjkuCBhIB-242" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="466" y="119.81818181818181" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-247" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+push(FileDTO)" vertex="1">
+          <mxGeometry height="30" width="466" y="127.81818181818181" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-248" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+pop() : FileDTO" vertex="1">
+          <mxGeometry height="30" width="466" y="157.8181818181818" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-249" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+peek() : FileDTO" vertex="1">
+          <mxGeometry height="30" width="466" y="187.8181818181818" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-250" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+isEmpty() : bool" vertex="1">
+          <mxGeometry height="30" width="466" y="217.8181818181818" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-251" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+clear()" vertex="1">
+          <mxGeometry height="30" width="466" y="247.8181818181818" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-252" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getHistory() : vector" vertex="1">
+          <mxGeometry height="30" width="466" y="277.8181818181818" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-253" parent="rgM3wcsXimKzjkuCBhIB-242" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+size() : size_t" vertex="1">
+          <mxGeometry height="30" width="466" y="307.8181818181818" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-254" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26.782608695652176;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="PlaybackState" vertex="1">
+          <mxGeometry height="628.7826086956522" width="311" x="650" y="2108" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-255" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-PlayerState state_" vertex="1">
+          <mxGeometry height="27" width="311" y="26.782608695652176" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-256" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-FileDTO currentSong_" vertex="1">
+          <mxGeometry height="27" width="311" y="53.78260869565217" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-257" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-bool hasSong_" vertex="1">
+          <mxGeometry height="27" width="311" y="80.78260869565217" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-258" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-bool isVideo_" vertex="1">
+          <mxGeometry height="27" width="311" y="107.78260869565217" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-259" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-int currentPositionSeconds_" vertex="1">
+          <mxGeometry height="27" width="311" y="134.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-260" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-int totalDurationSeconds_" vertex="1">
+          <mxGeometry height="27" width="311" y="161.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-261" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-int volumePercent_" vertex="1">
+          <mxGeometry height="27" width="311" y="188.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-262" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-bool isMuted_" vertex="1">
+          <mxGeometry height="27" width="311" y="215.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-263" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-RepeatMode repeatMode_" vertex="1">
+          <mxGeometry height="27" width="311" y="242.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-264" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-ShuffleMode shuffleMode_" vertex="1">
+          <mxGeometry height="27" width="311" y="269.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-265" parent="rgM3wcsXimKzjkuCBhIB-254" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="311" y="296.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-266" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getState() : PlayerState" vertex="1">
+          <mxGeometry height="27" width="311" y="304.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-267" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setState(PlayerState)" vertex="1">
+          <mxGeometry height="27" width="311" y="331.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-268" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getCurrentSong() : FileDTO" vertex="1">
+          <mxGeometry height="27" width="311" y="358.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-269" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setCurrentSong(FileDTO)" vertex="1">
+          <mxGeometry height="27" width="311" y="385.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-270" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+hasSong() : bool" vertex="1">
+          <mxGeometry height="27" width="311" y="412.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-271" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+isVideo() : bool" vertex="1">
+          <mxGeometry height="27" width="311" y="439.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-272" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+isPlaying() : bool" vertex="1">
+          <mxGeometry height="27" width="311" y="466.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-273" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+isPaused() : bool" vertex="1">
+          <mxGeometry height="27" width="311" y="493.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-274" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+isStopped() : bool" vertex="1">
+          <mxGeometry height="27" width="311" y="520.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-275" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getVolumePercent() : int" vertex="1">
+          <mxGeometry height="27" width="311" y="547.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-276" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getRepeatMode() : RepeatMode" vertex="1">
+          <mxGeometry height="27" width="311" y="574.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-277" parent="rgM3wcsXimKzjkuCBhIB-254" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getShuffleMode() : ShuffleMode" vertex="1">
+          <mxGeometry height="27" width="311" y="601.7826086956522" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-278" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26.666666666666668;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="AudioEngine" vertex="1">
+          <mxGeometry height="655.6666666666667" width="309" x="824" y="1314" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-279" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-void* music_" vertex="1">
+          <mxGeometry height="27" width="309" y="26.666666666666668" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-280" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-mutex mutex_" vertex="1">
+          <mxGeometry height="27" width="309" y="53.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-281" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-atomic&lt;PlayerState&gt; state_" vertex="1">
+          <mxGeometry height="27" width="309" y="80.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-282" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-atomic&lt;bool&gt; initialized_" vertex="1">
+          <mxGeometry height="27" width="309" y="107.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-283" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-string currentFilePath_" vertex="1">
+          <mxGeometry height="27" width="309" y="134.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-284" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-atomic&lt;int&gt; volume_" vertex="1">
+          <mxGeometry height="27" width="309" y="161.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-285" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-atomic&lt;int&gt; duration_" vertex="1">
+          <mxGeometry height="27" width="309" y="188.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-286" parent="rgM3wcsXimKzjkuCBhIB-278" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="309" y="215.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-287" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+initialize() : bool" vertex="1">
+          <mxGeometry height="27" width="309" y="223.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-288" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+shutdown()" vertex="1">
+          <mxGeometry height="27" width="309" y="250.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-289" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+load(string) : bool" vertex="1">
+          <mxGeometry height="27" width="309" y="277.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-290" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+play() : bool" vertex="1">
+          <mxGeometry height="27" width="309" y="304.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-291" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+pause()" vertex="1">
+          <mxGeometry height="27" width="309" y="331.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-292" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+resume()" vertex="1">
+          <mxGeometry height="27" width="309" y="358.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-293" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+stop()" vertex="1">
+          <mxGeometry height="27" width="309" y="385.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-294" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+togglePlayPause()" vertex="1">
+          <mxGeometry height="27" width="309" y="412.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-295" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+seek(int) : bool" vertex="1">
+          <mxGeometry height="27" width="309" y="439.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-296" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setVolume(int)" vertex="1">
+          <mxGeometry height="27" width="309" y="466.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-297" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getVolume() : int" vertex="1">
+          <mxGeometry height="27" width="309" y="493.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-298" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getState() : PlayerState" vertex="1">
+          <mxGeometry height="27" width="309" y="520.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-299" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getCurrentPosition() : int" vertex="1">
+          <mxGeometry height="27" width="309" y="547.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-300" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getDuration() : int" vertex="1">
+          <mxGeometry height="27" width="309" y="574.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-301" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setStateCallback(callback)" vertex="1">
+          <mxGeometry height="27" width="309" y="601.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-302" parent="rgM3wcsXimKzjkuCBhIB-278" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setSongEndedCallback(callback)" vertex="1">
+          <mxGeometry height="27" width="309" y="628.6666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-303" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=47.66666666666667;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="&lt;&lt;interface&gt;&gt;&#xa;IMediaPlayerService" vertex="1">
+          <mxGeometry height="279.6666666666667" width="280" x="1011" y="2273" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-304" parent="rgM3wcsXimKzjkuCBhIB-303" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="280" y="47.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-305" parent="rgM3wcsXimKzjkuCBhIB-303" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+load(string) : bool" vertex="1">
+          <mxGeometry height="32" width="280" y="55.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-306" parent="rgM3wcsXimKzjkuCBhIB-303" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+play() : bool" vertex="1">
+          <mxGeometry height="32" width="280" y="87.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-307" parent="rgM3wcsXimKzjkuCBhIB-303" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+pause()" vertex="1">
+          <mxGeometry height="32" width="280" y="119.66666666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-308" parent="rgM3wcsXimKzjkuCBhIB-303" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+stop()" vertex="1">
+          <mxGeometry height="32" width="280" y="151.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-309" parent="rgM3wcsXimKzjkuCBhIB-303" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+seek(int) : bool" vertex="1">
+          <mxGeometry height="32" width="280" y="183.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-310" parent="rgM3wcsXimKzjkuCBhIB-303" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+setVolume(int)" vertex="1">
+          <mxGeometry height="32" width="280" y="215.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-311" parent="rgM3wcsXimKzjkuCBhIB-303" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getState() : PlayerState" vertex="1">
+          <mxGeometry height="32" width="280" y="247.66666666666669" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-312" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=51;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="&lt;&lt;interface&gt;&gt;&#xa;IPlaybackController" vertex="1">
+          <mxGeometry height="229" width="295" x="2067" y="2297" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-313" parent="rgM3wcsXimKzjkuCBhIB-312" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="295" y="51" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-314" parent="rgM3wcsXimKzjkuCBhIB-312" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+playSong(FileDTO) : bool" vertex="1">
+          <mxGeometry height="34" width="295" y="59" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-315" parent="rgM3wcsXimKzjkuCBhIB-312" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+play()" vertex="1">
+          <mxGeometry height="34" width="295" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-316" parent="rgM3wcsXimKzjkuCBhIB-312" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+pause()" vertex="1">
+          <mxGeometry height="34" width="295" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-317" parent="rgM3wcsXimKzjkuCBhIB-312" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+stop()" vertex="1">
+          <mxGeometry height="34" width="295" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-318" parent="rgM3wcsXimKzjkuCBhIB-312" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+getState() : PlaybackState" vertex="1">
+          <mxGeometry height="34" width="295" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-319" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=62.25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="&lt;&lt;interface&gt;&gt;&#xa;IQueueController" vertex="1">
+          <mxGeometry height="154.25" width="241" x="2413" y="2333" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-320" parent="rgM3wcsXimKzjkuCBhIB-319" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="241" y="62.25" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-321" parent="rgM3wcsXimKzjkuCBhIB-319" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+next() : FileDTO" vertex="1">
+          <mxGeometry height="42" width="241" y="70.25" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-322" parent="rgM3wcsXimKzjkuCBhIB-319" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+previous() : FileDTO" vertex="1">
+          <mxGeometry height="42" width="241" y="112.25" as="geometry" />
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-323" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-166" style="curved=1;startArrow=none;endArrow=open;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-186" value="uses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-324" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-176" style="curved=1;startArrow=none;endArrow=open;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-211" value="uses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-325" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-186" style="curved=1;startArrow=none;endArrow=open;endSize=12;exitX=0;exitY=0.69;entryX=0.5;entryY=0;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-254" value="updates">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="806" y="2071" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-326" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-186" style="curved=1;startArrow=none;endArrow=open;endSize=12;exitX=0;exitY=0.75;entryX=0.29;entryY=0;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-303" value="uses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="2071" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-327" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-186" style="curved=1;startArrow=diamondThin;startSize=14;startFill=0;endArrow=none;exitX=0.5;exitY=1;entryX=0.3;entryY=0;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-242" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1594" y="2071" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-328" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-278" style="curved=1;dashed=1;startArrow=none;endArrow=block;endSize=16;endFill=0;exitX=0.96;exitY=1;entryX=0.53;entryY=0;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-303" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1169" y="2071" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-329" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-186" style="curved=1;dashed=1;startArrow=none;endArrow=block;endSize=16;endFill=0;exitX=1;exitY=0.74;entryX=0.5;entryY=0;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-312" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2215" y="2071" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-330" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-211" style="curved=1;dashed=1;startArrow=none;endArrow=block;endSize=16;endFill=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-319" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rgM3wcsXimKzjkuCBhIB-331" edge="1" parent="1" source="rgM3wcsXimKzjkuCBhIB-182" style="curved=1;startArrow=none;endArrow=open;endSize=12;exitX=0.33;exitY=1;entryX=0.7;entryY=0;rounded=0;" target="rgM3wcsXimKzjkuCBhIB-242" value="uses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1982" y="2071" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

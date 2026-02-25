@@ -1,0 +1,1059 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram name="Page-1" id="4Rcp0RotmFDy1k6T5UaK">
+    <mxGraphModel dx="6947" dy="4173" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-1" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="621" width="986" x="670" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-2" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="🔌 USB Hardware" vertex="1">
+          <mxGeometry height="54" width="188" x="913" y="906" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-3" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Duyệt File Media" vertex="1">
+          <mxGeometry height="135" width="135" x="939" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-4" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Phân trang (25 item)" vertex="1">
+          <mxGeometry height="163" width="163" x="1208" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-5" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Lọc định dạng" vertex="1">
+          <mxGeometry height="116" width="116" x="1231" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-6" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Tìm kiếm" vertex="1">
+          <mxGeometry height="82" width="82" x="713" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-7" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Sắp xếp" vertex="1">
+          <mxGeometry height="73" width="73" x="718" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-8" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Phát hiện kết nối USB" vertex="1">
+          <mxGeometry height="172" width="172" x="1203" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-9" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Auto-mount &amp; Scan" vertex="1">
+          <mxGeometry height="153" width="153" x="1477" y="673" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-10" edge="1" parent="1" style="curved=1;startArrow=none;endArrow=block;exitX=0.62;exitY=0;entryX=0.1;entryY=1;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="863" y="735" />
+            </Array>
+            <mxPoint x="768.78" y="906" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-11" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-2" style="curved=1;startArrow=none;endArrow=block;exitX=0.66;exitY=0;entryX=0;entryY=0.68;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1152" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-12" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-3" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=0.89;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-4" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1152" y="366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-13" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-3" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1.01;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-5" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-14" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-8" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-9" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-15" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-6" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1.01;exitY=0.5;entryX=0.19;entryY=0;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-3" value="extend">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="863" y="326" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-16" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-7" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=0.99;exitY=0.49;entryX=0;entryY=0.38;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-3" value="extend">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="863" y="521" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-17" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-3" style="curved=1;startArrow=none;endArrow=none;exitX=1.01;exitY=0.89;entryX=0;entryY=0.2;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1152" y="669" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-18" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="User" vertex="1">
+          <mxGeometry height="60" width="30" x="750" y="903" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-19" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Feature 2: Quản lý Playlist" vertex="1">
+          <mxGeometry height="1187" width="501" x="849" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-20" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="👤 User" vertex="1">
+          <mxGeometry height="54" width="119" x="680" y="1386" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-21" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="💾 File System / Database" vertex="1">
+          <mxGeometry height="54" width="252" x="1400" y="1505" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-22" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Xem DS Playlist" vertex="1">
+          <mxGeometry height="125" width="125" x="895" y="1035" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-23" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Tạo Playlist mới" vertex="1">
+          <mxGeometry height="132" width="132" x="892" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-24" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Xóa Playlist" vertex="1">
+          <mxGeometry height="98" width="98" x="909" y="1392" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-25" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Xem chi tiết bài hát" vertex="1">
+          <mxGeometry height="159" width="159" x="1155" y="1761" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-26" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Thêm bài vào Playlist" vertex="1">
+          <mxGeometry height="168" width="168" x="859" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-27" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Xóa bài khỏi Playlist" vertex="1">
+          <mxGeometry height="160" width="160" x="878" y="1783" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-28" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Lưu dữ liệu xuống Disk" vertex="1">
+          <mxGeometry height="181" width="181" x="1169" y="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-29" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Xem Lịch sử phát" vertex="1">
+          <mxGeometry height="139" width="139" x="888" y="2013" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-30" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-20" style="curved=1;startArrow=none;endArrow=block;exitX=0.56;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-22" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="1098" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-31" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-20" style="curved=1;startArrow=none;endArrow=block;exitX=0.64;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-23" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="1276" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-32" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-20" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.86;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-24" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="1441" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-33" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-20" style="curved=1;startArrow=none;endArrow=block;exitX=0.53;exitY=1;entryX=0;entryY=0.98;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-25" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="1978" />
+              <mxPoint x="1093" y="1978" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-34" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-20" style="curved=1;startArrow=none;endArrow=block;exitX=0.53;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-29" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="2082" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-35" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-26" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.24;entryX=0.25;entryY=0;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-25" value="extend">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1093" y="1554" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-36" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-27" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.42;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-25" value="extend">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1093" y="1841" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-37" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-23" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0.22;entryY=0;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-28" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1093" y="1276" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-38" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-24" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.18;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-28" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1093" y="1441" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-39" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-26" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.81;entryX=0.1;entryY=1;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-28" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1093" y="1709" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-40" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-27" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.65;entryX=0.31;entryY=1;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-28" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1093" y="1904" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-41" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-28" style="curved=1;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-21" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-42" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Feature 3: Queue Management" vertex="1">
+          <mxGeometry height="1766" width="657" x="849" y="2210" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-43" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Cấu hình Phát (Playback Config)" vertex="1">
+          <mxGeometry height="507" width="607" x="874" y="2230" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-44" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Quản lý Danh sách" vertex="1">
+          <mxGeometry height="669" width="265" x="874" y="3287" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-45" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="👤 User" vertex="1">
+          <mxGeometry height="54" width="119" x="680" y="3117" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-46" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Nạp từ Folder&#xa;(File Browser)" vertex="1">
+          <mxGeometry height="215" width="215" x="899" y="2772" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-47" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Nạp từ Playlist&#xa;(Playlist Mgr)" vertex="1">
+          <mxGeometry height="215" width="215" x="899" y="3037" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-48" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Sắp xếp lại&#xa;(Reorder)" vertex="1">
+          <mxGeometry height="178" width="178" x="917" y="3322" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-49" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Thêm/Xóa bài" vertex="1">
+          <mxGeometry height="116" width="116" x="948" y="3550" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-50" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Xóa tất cả&#xa;(Clear Queue)" vertex="1">
+          <mxGeometry height="205" width="205" x="904" y="3716" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-51" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Bật/Tắt Shuffle" vertex="1">
+          <mxGeometry height="129" width="129" x="942" y="2308" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-52" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Chỉnh chế độ Loop&#xa;(One/All/Off)" vertex="1">
+          <mxGeometry height="215" width="215" x="899" y="2487" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-53" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Tạo Shuffle Vector&#xa;(Random Mapping)" vertex="1">
+          <mxGeometry height="215" width="215" x="1241" y="2265" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-54" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-45" style="curved=1;startArrow=none;endArrow=block;exitX=0.57;exitY=0.01;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-46" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="2879" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-55" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-45" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.51;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-47" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-56" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-45" style="curved=1;startArrow=none;endArrow=block;exitX=0.57;exitY=1.01;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-48" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="3411" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-57" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-45" style="curved=1;startArrow=none;endArrow=block;exitX=0.54;exitY=1.01;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-49" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="3608" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-58" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-45" style="curved=1;startArrow=none;endArrow=block;exitX=0.53;exitY=1.01;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-50" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="3819" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-59" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-45" style="curved=1;startArrow=none;endArrow=block;exitX=0.52;exitY=0.01;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-51" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="2373" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-60" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-45" style="curved=1;startArrow=none;endArrow=block;exitX=0.53;exitY=0.01;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-52" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="2594" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-61" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-51" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-53" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-62" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Feature 4: Phát nhạc &amp; Điều khiển" vertex="1">
+          <mxGeometry height="1144" width="849" x="680" y="4089" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-63" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="👤 User" vertex="1">
+          <mxGeometry height="54" width="119" x="729" y="4000" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-64" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="⚙️ Audio Engine / SDL2" vertex="1">
+          <mxGeometry height="54" width="230" x="1579" y="4798" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-65" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Phát / Tạm dừng&#xa;(Play/Pause/Stop)" vertex="1">
+          <mxGeometry height="215" width="215" x="972" y="4850" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-66" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Chuyển bài&#xa;(Next/Previous)" vertex="1">
+          <mxGeometry height="215" width="215" x="972" y="4205" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-67" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Tua thời gian&#xa;(Seek)" vertex="1">
+          <mxGeometry height="168" width="168" x="705" y="5018" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-68" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Chỉnh Âm lượng&#xa;(Vol Up/Down)" vertex="1">
+          <mxGeometry height="215" width="215" x="1289" y="4261" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-69" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Tắt tiếng nhanh&#xa;(Mute)" vertex="1">
+          <mxGeometry height="192" width="192" x="984" y="4470" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-70" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Xử lý trên Audio Thread&#xa;(SDL2 Multi-threading)" vertex="1">
+          <mxGeometry height="215" width="215" x="1289" y="4718" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-71" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Tự động chuyển bài&#xa;(Auto Next Logic)" vertex="1">
+          <mxGeometry height="215" width="215" x="1289" y="4983" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-72" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-63" style="curved=1;startArrow=none;endArrow=block;exitX=0.55;exitY=1;entryX=0.19;entryY=0;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-65" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="922" y="4703" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-73" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-63" style="curved=1;startArrow=none;endArrow=block;exitX=0.61;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-66" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="922" y="4313" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-74" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-63" style="curved=1;startArrow=none;endArrow=block;exitX=0.71;exitY=1;entryX=0.1;entryY=0;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-68" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="922" y="4170" />
+              <mxPoint x="1238" y="4170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-75" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-63" style="curved=1;startArrow=none;endArrow=block;exitX=0.56;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-69" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="922" y="4566" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-76" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-67" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.96;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-65" value="extend">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="922" y="5102" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-77" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-69" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0.1;entryY=1;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-68" value="extend">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1238" y="4566" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-78" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-65" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.08;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-70" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1238" y="4825" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-79" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-65" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.92;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-71" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1238" y="5090" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-80" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-70" style="curved=1;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.51;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-64" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-81" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Feature 5: Metadata Management" vertex="1">
+          <mxGeometry height="825" width="1109" x="680" y="5339" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-82" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="👤 User" vertex="1">
+          <mxGeometry height="54" width="119" x="970" y="5250" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-83" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="💾 File System / TagLib" vertex="1">
+          <mxGeometry height="54" width="231" x="1839" y="5716" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-84" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Xem Metadata&#xa;(View Info)" vertex="1">
+          <mxGeometry height="211" width="211" x="1237" y="5509" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-85" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="View Audio Tags&#xa;(Title, Artist...)" vertex="1">
+          <mxGeometry height="215" width="215" x="922" y="5374" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-86" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="View Video Info&#xa;(Codec, Bitrate...)" vertex="1">
+          <mxGeometry height="215" width="215" x="922" y="5639" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-87" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Sửa Metadata&#xa;(Edit Tags)" vertex="1">
+          <mxGeometry height="203" width="203" x="928" y="5904" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-88" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Thêm Key mới" vertex="1">
+          <mxGeometry height="118" width="118" x="705" y="5947" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-89" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Đọc File Header&#xa;(Read)" vertex="1">
+          <mxGeometry height="191" width="191" x="1562" y="5519" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-90" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Ghi File Header&#xa;(Write/Save)" vertex="1">
+          <mxGeometry height="215" width="215" x="1549" y="5914" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-91" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-82" style="curved=1;startArrow=none;endArrow=block;exitX=0.77;exitY=1;entryX=0.12;entryY=0;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-84" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1187" y="5410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-92" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-85" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.07;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-84" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1187" y="5482" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-93" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-86" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.92;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-84" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1187" y="5747" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-94" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-87" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.14;entryX=0.22;entryY=1;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-84" value="extend">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1187" y="5892" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-95" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-88" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.49;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-87" value="extend">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-96" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-84" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-89" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-97" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-87" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.55;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-90" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1187" y="6021" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-98" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-89" style="curved=1;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0.38;entryY=0.01;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-83" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1814" y="5614" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-99" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-90" style="curved=1;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0.44;entryY=1.01;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-83" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1814" y="6021" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-100" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Feature 6: Hardware Integration" vertex="1">
+          <mxGeometry height="791" width="1265" x="720" y="6190" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-101" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="HI-02: Xử lý Output" vertex="1">
+          <mxGeometry height="301" width="582" x="745" y="6210" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-102" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="HI-01: Xử lý Input" vertex="1">
+          <mxGeometry height="594" width="582" x="1377" y="6367" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-103" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="🔌 S32K144 Board" vertex="1">
+          <mxGeometry height="54" width="192" x="1099" y="7016" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-104" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Nhận tín hiệu Nút bấm&#xa;(Button Input)" vertex="1">
+          <mxGeometry height="215" width="215" x="1402" y="6424" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-105" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Nhận tín hiệu ADC&#xa;(Volume Input)" vertex="1">
+          <mxGeometry height="215" width="215" x="1402" y="6689" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-106" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Phân tích Giao thức&#xa;(Parse &amp; Validate)" vertex="1">
+          <mxGeometry height="215" width="215" x="1720" y="6402" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-107" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Ánh xạ Lệnh&#xa;(Map to Logic)" vertex="1">
+          <mxGeometry height="215" width="215" x="1720" y="6711" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-108" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Gửi Metadata ra LCD&#xa;(Send Info)" vertex="1">
+          <mxGeometry height="215" width="215" x="770" y="6261" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-109" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" value="Đóng gói Gói tin&#xa;(Serialize/Packetizing)" vertex="1">
+          <mxGeometry height="215" width="215" x="1087" y="6245" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-110" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-103" style="curved=1;startArrow=none;endArrow=block;exitX=0.54;exitY=-0.01;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-104" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1327" y="6531" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-111" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-103" style="curved=1;startArrow=none;endArrow=block;exitX=0.57;exitY=-0.01;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-105" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1327" y="6796" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-112" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-108" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.69;entryX=0.46;entryY=-0.01;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-103" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1036" y="6430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-113" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-104" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.25;entryX=0;entryY=0.32;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-106" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1669" y="6454" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-114" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-105" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.01;entryX=0;entryY=0.92;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-106" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1669" y="6642" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-115" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-104" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.98;entryX=0;entryY=0.08;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-107" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1669" y="6686" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-116" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-105" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.74;entryX=0;entryY=0.67;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-107" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1669" y="6873" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-117" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-108" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=1;exitY=0.45;entryX=0;entryY=0.5;rounded=0;" target="WV-EpzLgARAUTwuNkIDa-109" value="include">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1036" y="6353" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-118" parent="1" style="ellipse;whiteSpace=wrap;html=1;direction=south;dashed=1;shadow=0;gradientColor=none;" value="" vertex="1">
+          <mxGeometry height="620" width="340" x="2580" y="1730" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-119" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="2210" width="2240" x="2300" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-120" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=24;fontStyle=1;verticalAlign=middle;align=center;" value="Application" vertex="1">
+          <mxGeometry height="40" width="100" x="2342" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-121" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="60" width="180" x="2302" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-122" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=24;fontStyle=1;verticalAlign=middle;align=center;" value="Block Diagram" vertex="1">
+          <mxGeometry height="40" width="100" x="2350" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-123" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=21;labelBackgroundColor=default;fillColor=#FFF2CC;strokeColor=#d6b656;fontColor=#FFF2CC;labelPosition=right;verticalLabelPosition=bottom;align=left;verticalAlign=top;" value="" vertex="1">
+          <mxGeometry height="1124" width="2070" x="2460" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-124" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="470" width="1280" x="2540" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-125" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=21;fontStyle=1;verticalAlign=middle;align=center;fontFamily=Helvetica;fontColor=default;labelBackgroundColor=#F8CECC;" value="View" vertex="1">
+          <mxGeometry height="70" width="90" x="2550" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-126" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="580" width="590" x="3860" y="741" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-127" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=21;fontStyle=1;verticalAlign=middle;align=center;fontFamily=Helvetica;fontColor=default;labelBackgroundColor=#F8CECC;" value="Model" vertex="1">
+          <mxGeometry height="70" width="90" x="3860" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-128" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="MediaFile Metadata" vertex="1">
+          <mxGeometry height="90" width="170" x="3950" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-129" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Video Frame DTO" vertex="1">
+          <mxGeometry height="90" width="170" x="4230" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-130" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Playback Sate" vertex="1">
+          <mxGeometry height="90" width="170" x="3950" y="949" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-131" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Sytem ConFig" vertex="1">
+          <mxGeometry height="90" width="170" x="3950" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-132" parent="1" style="rounded=0;fontFamily=Helvetica;fontSize=11;labelBackgroundColor=default;fillColor=#F8CECC;strokeColor=#b85450;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="500" width="1280" x="2540" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-133" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=21;fontStyle=1;verticalAlign=middle;align=center;fontFamily=Helvetica;fontColor=default;labelBackgroundColor=#F8CECC;" value="Controller" vertex="1">
+          <mxGeometry height="70" width="120" x="2540" y="1049" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-134" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="&lt;div&gt;Application Central&amp;nbsp;&lt;/div&gt;&lt;div&gt;Controller&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="205" x="3070" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-135" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-119" style="endArrow=none;html=1;rounded=0;exitX=0.002;exitY=0.552;exitDx=0;exitDy=0;entryX=0.998;entryY=0.543;entryDx=0;entryDy=0;strokeWidth=7;exitPerimeter=0;entryPerimeter=0;" target="WV-EpzLgARAUTwuNkIDa-119" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2630" y="1690" as="sourcePoint" />
+            <mxPoint x="2680" y="1640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-136" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;" value="" vertex="1">
+          <mxGeometry height="630" width="2055" x="2475" y="1630" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-137" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=24;fontStyle=1;verticalAlign=middle;align=center;" value="Service" vertex="1">
+          <mxGeometry height="150" width="140" x="2310" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-138" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#60A917;fontColor=#ffffff;strokeColor=#2D7600;" value="" vertex="1">
+          <mxGeometry height="250" width="1090" x="2570" y="1670" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-139" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#008A00;fontColor=#ffffff;strokeColor=#005700;" value="" vertex="1">
+          <mxGeometry height="280" width="1100" x="2565" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-140" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=25;fontStyle=1;verticalAlign=middle;align=center;fontFamily=Helvetica;fontColor=default;labelBackgroundColor=#60A917;" value="IO Service" vertex="1">
+          <mxGeometry height="90" width="135" x="2625" y="1670" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-141" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="File System&lt;div&gt;Service&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="3026" y="1698" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-142" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Taglib Metadata" vertex="1">
+          <mxGeometry height="90" width="170" x="3386" y="1788" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-143" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=25;fontStyle=1;verticalAlign=middle;align=center;fontFamily=Helvetica;fontColor=default;labelBackgroundColor=#008A00;" value="Service Core&amp;nbsp;" vertex="1">
+          <mxGeometry height="90" width="135" x="2617.5" y="1965" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-144" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="UART Serial&amp;nbsp;&lt;div&gt;Manager&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="2617" y="1788" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-145" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Playlist Manager" vertex="1">
+          <mxGeometry height="90" width="170" x="3026" y="2100" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-146" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-119" style="endArrow=none;html=1;rounded=0;exitX=0.001;exitY=0.836;exitDx=0;exitDy=0;strokeWidth=7;exitPerimeter=0;entryX=1.002;entryY=0.836;entryDx=0;entryDy=0;entryPerimeter=0;" target="WV-EpzLgARAUTwuNkIDa-119" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3120" y="2610" as="sourcePoint" />
+            <mxPoint x="3940" y="2416" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-147" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1BA1E2;strokeColor=#006EAF;fontColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="310" width="2030" x="2493.5" y="2270" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-148" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=24;fontStyle=1;verticalAlign=middle;align=center;" value="Hardware" vertex="1">
+          <mxGeometry height="150" width="140" x="2320" y="2270" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-149" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="S32K144 Board" vertex="1">
+          <mxGeometry height="90" width="170" x="2700" y="2370" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-150" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=25;fontStyle=1;verticalAlign=middle;align=center;fontFamily=Helvetica;fontColor=default;labelBackgroundColor=#1BA1E2;" value="Hardware &amp;amp; OS" vertex="1">
+          <mxGeometry height="90" width="135" x="2550" y="2280" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-151" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Linux Audio Driver" vertex="1">
+          <mxGeometry height="90" width="170" x="3380" y="2410" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-152" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="USB Storage" vertex="1">
+          <mxGeometry height="90" width="170" x="4129" y="2420" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-153" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Hardware Controller&amp;nbsp;" vertex="1">
+          <mxGeometry height="90" width="170" x="2590" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-154" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Playback Controller" vertex="1">
+          <mxGeometry height="90" width="170" x="2800" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-155" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Queue Controller" vertex="1">
+          <mxGeometry height="90" width="170" x="2940" y="1419" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-156" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="OPENGL_DRIVER" vertex="1">
+          <mxGeometry height="90" width="170" x="3673" y="2410" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-157" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Library Controller" vertex="1">
+          <mxGeometry height="90" width="170" x="3030" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-158" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Mouse/ Keyboard Input" vertex="1">
+          <mxGeometry height="90" width="170" x="2699.5" y="2480" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-159" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-144" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;fontSize=17;labelBackgroundColor=#DAE8FC;" target="WV-EpzLgARAUTwuNkIDa-161" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2410" y="1833" />
+              <mxPoint x="2410" y="1275" />
+            </Array>
+            <mxPoint x="3010" y="2353" as="sourcePoint" />
+            <mxPoint x="2610" y="1760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-160" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Persistence Service" vertex="1">
+          <mxGeometry height="90" width="170" x="2617" y="2100" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-161" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="EVENT BUS&lt;div&gt;Queue&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="100" x="2410" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-162" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="390" width="1120" x="2640" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-163" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=21;fontStyle=1;verticalAlign=middle;align=center;fontFamily=Helvetica;fontColor=default;labelBackgroundColor=#F8CECC;" value="Main Window&lt;div&gt;(Docking Host)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="180" x="3100" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-164" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" value="A. LEFT SIDEBAR&#xa;&#xa;&#xa;&#xa;&#xa;&#xa;&#xa;Tab chức năng chuyển trang" vertex="1">
+          <mxGeometry height="220" width="110" x="2730" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-165" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" value="C. RIGHT SIDEBAR" vertex="1">
+          <mxGeometry height="220" width="210" x="3440" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-166" parent="WV-EpzLgARAUTwuNkIDa-165" style="whiteSpace=wrap;strokeWidth=2;" value="Song Info" vertex="1">
+          <mxGeometry height="62.17" width="105.84724137931033" x="59.995172413793114" y="34.28" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-167" parent="WV-EpzLgARAUTwuNkIDa-165" style="whiteSpace=wrap;strokeWidth=2;" value="&#xa;QueueWindow" vertex="1">
+          <mxGeometry height="62.17" width="105.84724137931033" x="59.995172413793114" y="136.3" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-168" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" value="D. BOTTOM BAR" vertex="1">
+          <mxGeometry height="90" width="920" x="2730" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-169" parent="WV-EpzLgARAUTwuNkIDa-168" style="whiteSpace=wrap;strokeWidth=2;" value="Player Control Panel" vertex="1">
+          <mxGeometry height="39.193548387096776" width="619.3464052287582" x="174.37908496732027" y="31.20967741935484" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-170" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="System Controller" vertex="1">
+          <mxGeometry height="90" width="170" x="3470" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-171" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Vdeo Render&lt;div&gt;Controller&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="3650" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-172" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="History Manager" vertex="1">
+          <mxGeometry height="90" width="170" x="2720" y="1419" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-173" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-172" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-154" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3070" y="1090" as="sourcePoint" />
+            <mxPoint x="3120" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-174" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-153" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-134" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2675" y="1180" />
+            </Array>
+            <mxPoint x="3370" y="1410" as="sourcePoint" />
+            <mxPoint x="3420" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-175" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-154" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-134" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3040" y="1275" as="sourcePoint" />
+            <mxPoint x="3538" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-176" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-155" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-154" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3025" y="1390" />
+              <mxPoint x="2928" y="1390" />
+            </Array>
+            <mxPoint x="3190" y="1305" as="sourcePoint" />
+            <mxPoint x="3488" y="1230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-177" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-157" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-134" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3300" y="1275" as="sourcePoint" />
+            <mxPoint x="3396" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-178" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-170" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-134" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3555" y="1210" />
+              <mxPoint x="3224" y="1210" />
+            </Array>
+            <mxPoint x="3532" y="1265" as="sourcePoint" />
+            <mxPoint x="3420" y="1190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-179" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-134" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3742" y="1180" />
+            </Array>
+            <mxPoint x="3742" y="1255" as="sourcePoint" />
+            <mxPoint x="3430" y="1180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-180" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="App ConFig" vertex="1">
+          <mxGeometry height="90" width="170" x="4240" y="949" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-181" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="MediaLibrary Model" vertex="1">
+          <mxGeometry height="90" width="170" x="4240" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-182" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6D8764;fontColor=#ffffff;strokeColor=#3A5431;" value="" vertex="1">
+          <mxGeometry height="550" width="794" x="3689" y="1670" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-183" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Audio Engine&amp;nbsp;&lt;div&gt;Service&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="3780" y="1830" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-184" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="OpenGL Texture&lt;div&gt;Service&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="4170" y="1830" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-185" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="TextureService" vertex="1">
+          <mxGeometry height="90" width="170" x="3780" y="2030" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-186" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=25;fontStyle=1;verticalAlign=middle;align=center;fontFamily=Helvetica;fontColor=default;labelBackgroundColor=#6D8764;" value="Multimedia Service" vertex="1">
+          <mxGeometry height="90" width="135" x="3780" y="1690" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-187" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-156" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="WV-EpzLgARAUTwuNkIDa-156">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-188" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-158" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;fontSize=17;labelBackgroundColor=#DAE8FC;" target="WV-EpzLgARAUTwuNkIDa-161" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2460" y="2525" />
+            </Array>
+            <mxPoint x="2697" y="2678" as="sourcePoint" />
+            <mxPoint x="2505" y="2120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-189" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-161" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-134" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2580" y="1240" />
+              <mxPoint x="2580" y="1135" />
+            </Array>
+            <mxPoint x="2640" y="1130" as="sourcePoint" />
+            <mxPoint x="2690" y="1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-190" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-149" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-144" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2760" y="2260" as="sourcePoint" />
+            <mxPoint x="2810" y="2210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-191" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-144" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-153" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2860" y="1833" />
+              <mxPoint x="2860" y="1580" />
+              <mxPoint x="2675" y="1580" />
+            </Array>
+            <mxPoint x="2690" y="1575" as="sourcePoint" />
+            <mxPoint x="3085" y="1500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-192" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-157" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;" target="WV-EpzLgARAUTwuNkIDa-141" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3120" y="1345" />
+              <mxPoint x="3120" y="1630" />
+              <mxPoint x="3111" y="1630" />
+            </Array>
+            <mxPoint x="3190" y="1710" as="sourcePoint" />
+            <mxPoint x="3240" y="1660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-193" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-157" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;" target="WV-EpzLgARAUTwuNkIDa-142" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3564" y="1540" as="sourcePoint" />
+            <mxPoint x="3390" y="1983" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-194" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-199" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;" target="WV-EpzLgARAUTwuNkIDa-145" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3360" y="1460" />
+              <mxPoint x="3260" y="1460" />
+              <mxPoint x="3260" y="1723" />
+              <mxPoint x="3310" y="1723" />
+              <mxPoint x="3310" y="2030" />
+              <mxPoint x="3111" y="2030" />
+            </Array>
+            <mxPoint x="3124" y="2000" as="sourcePoint" />
+            <mxPoint x="2950" y="2443" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-195" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-171" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;" target="WV-EpzLgARAUTwuNkIDa-184" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3735" y="1500" />
+              <mxPoint x="4255" y="1500" />
+            </Array>
+            <mxPoint x="3994" y="1510" as="sourcePoint" />
+            <mxPoint x="3820" y="1953" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-196" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-154" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;" target="WV-EpzLgARAUTwuNkIDa-183" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2770" y="1300" />
+              <mxPoint x="2770" y="1390" />
+              <mxPoint x="3971" y="1390" />
+              <mxPoint x="3971" y="1790" />
+              <mxPoint x="3908" y="1790" />
+            </Array>
+            <mxPoint x="3370" y="1510" as="sourcePoint" />
+            <mxPoint x="3920" y="1995" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-197" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-183" style="endArrow=classic;html=1;rounded=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-151" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3710" y="1875" />
+              <mxPoint x="3710" y="2110" />
+              <mxPoint x="3508" y="2110" />
+            </Array>
+            <mxPoint x="3440" y="2300" as="sourcePoint" />
+            <mxPoint x="3490" y="2250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-198" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Playlist" vertex="1">
+          <mxGeometry height="90" width="170" x="4103" y="1211" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-199" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Playlist Controller" vertex="1">
+          <mxGeometry height="90" width="170" x="3275" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-200" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-199" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-134" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3360" y="1135" />
+            </Array>
+            <mxPoint x="3681" y="1285" as="sourcePoint" />
+            <mxPoint x="3350" y="1210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-201" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="File Scanner" vertex="1">
+          <mxGeometry height="90" width="170" x="2920" y="1820" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-202" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="USB Monitor" vertex="1">
+          <mxGeometry height="90" width="170" x="3130" y="1820" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-203" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-141" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;" target="WV-EpzLgARAUTwuNkIDa-201" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3250" y="2060" as="sourcePoint" />
+            <mxPoint x="3300" y="2010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-204" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-141" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;" target="WV-EpzLgARAUTwuNkIDa-202" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="3214" y="1810" as="sourcePoint" />
+            <mxPoint x="3150" y="1842" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-205" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="Linux File System" vertex="1">
+          <mxGeometry height="90" width="170" x="3000" y="2410" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-206" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-201" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;fontSize=17;" target="WV-EpzLgARAUTwuNkIDa-205" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2962" y="2320" />
+              <mxPoint x="3042" y="2320" />
+            </Array>
+            <mxPoint x="3164" y="2300" as="sourcePoint" />
+            <mxPoint x="3100" y="2332" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-207" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-202" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;fontSize=17;" target="WV-EpzLgARAUTwuNkIDa-205" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3210" y="1910" />
+              <mxPoint x="3210" y="2280" />
+              <mxPoint x="3085" y="2280" />
+            </Array>
+            <mxPoint x="3050" y="2170" as="sourcePoint" />
+            <mxPoint x="3130" y="2670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-208" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-145" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;" target="WV-EpzLgARAUTwuNkIDa-160" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2864" y="2180" as="sourcePoint" />
+            <mxPoint x="2800" y="2212" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-209" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;labelBackgroundColor=default;" value="VideoDecoder" vertex="1">
+          <mxGeometry height="90" width="170" x="4170" y="2030" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-210" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-171" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;" target="WV-EpzLgARAUTwuNkIDa-209" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3778" y="1460" />
+              <mxPoint x="4040" y="1460" />
+              <mxPoint x="4040" y="2075" />
+            </Array>
+            <mxPoint x="4140" y="1500" as="sourcePoint" />
+            <mxPoint x="4660" y="1985" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-211" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-202" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;edgeStyle=orthogonalEdgeStyle;fontSize=17;" target="WV-EpzLgARAUTwuNkIDa-152" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3258" y="2040" />
+              <mxPoint x="3380" y="2040" />
+              <mxPoint x="3380" y="2280" />
+              <mxPoint x="4214" y="2280" />
+            </Array>
+            <mxPoint x="3470" y="2040" as="sourcePoint" />
+            <mxPoint x="3340" y="2540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-212" edge="1" parent="1" source="WV-EpzLgARAUTwuNkIDa-184" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-156" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="3972" y="1875" />
+              <mxPoint x="3972" y="2240" />
+              <mxPoint x="3758" y="2240" />
+            </Array>
+            <mxPoint x="4042" y="2190" as="sourcePoint" />
+            <mxPoint x="3770" y="2725" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-213" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" value="B. MAIN CONTENT" vertex="1">
+          <mxGeometry height="220" width="600" x="2840" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-214" parent="WV-EpzLgARAUTwuNkIDa-213" style="whiteSpace=wrap;strokeWidth=2;" value="USB Window" vertex="1">
+          <mxGeometry height="48.16" width="147.15" x="20" y="141.84" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-215" parent="WV-EpzLgARAUTwuNkIDa-213" style="whiteSpace=wrap;strokeWidth=2;" value="SongList Window" vertex="1">
+          <mxGeometry height="43.95" width="150" x="20" y="59.99999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-216" parent="WV-EpzLgARAUTwuNkIDa-213" style="whiteSpace=wrap;strokeWidth=2;" value="Library Window" vertex="1">
+          <mxGeometry height="48.16" width="128.57" x="190" y="141.84" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-217" edge="1" parent="WV-EpzLgARAUTwuNkIDa-213" source="WV-EpzLgARAUTwuNkIDa-214" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-215" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="270" as="sourcePoint" />
+            <mxPoint x="270" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-218" edge="1" parent="WV-EpzLgARAUTwuNkIDa-213" source="WV-EpzLgARAUTwuNkIDa-216" style="endArrow=classic;html=1;rounded=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;" target="WV-EpzLgARAUTwuNkIDa-215" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="190" as="sourcePoint" />
+            <mxPoint x="289" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-219" parent="WV-EpzLgARAUTwuNkIDa-213" style="whiteSpace=wrap;strokeWidth=2;" value="Video Panel" vertex="1">
+          <mxGeometry height="48.16" width="128.57" x="199" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-220" parent="WV-EpzLgARAUTwuNkIDa-213" style="whiteSpace=wrap;strokeWidth=2;" value="Seting Panel" vertex="1">
+          <mxGeometry height="48.16" width="110" x="350" y="141.84" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-221" parent="WV-EpzLgARAUTwuNkIDa-213" style="whiteSpace=wrap;strokeWidth=2;" value="History Window" vertex="1">
+          <mxGeometry height="48.16" width="110" x="350" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="WV-EpzLgARAUTwuNkIDa-222" parent="WV-EpzLgARAUTwuNkIDa-213" style="whiteSpace=wrap;strokeWidth=2;" value="Playlist Window" vertex="1">
+          <mxGeometry height="48.16" width="120" x="470" y="108.16" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

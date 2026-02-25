@@ -1,0 +1,155 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - coverage_filtered.info - app/model/MediaFileMetadata.cpp</title>
+  <link rel="stylesheet" type="text/css" href="../../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">LCOV - code coverage report</td></tr>
+            <tr><td class="ruler"><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../../index.html">top level</a> - <a href="index.html">app/model</a> - MediaFileMetadata.cpp<span style="font-size: 80%;"> (source / <a href="MediaFileMetadata.cpp.func-c.html">functions</a>)</span></td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only">Hit</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test:</td>
+            <td class="headerValue">coverage_filtered.info</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryHi">95.2&nbsp;%</td>
+            <td class="headerCovTableEntry">42</td>
+            <td class="headerCovTableEntry">40</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test Date:</td>
+            <td class="headerValue">2026-02-10 14:39:43</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
+            <td class="headerCovTableEntry">3</td>
+            <td class="headerCovTableEntry">3</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td class="headerItem">Branches:</td>
+            <td class="headerCovTableEntryLo">61.4&nbsp;%</td>
+            <td class="headerCovTableEntry">44</td>
+            <td class="headerCovTableEntry">27</td>
+          </tr>
+                  <tr><td><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <table cellpadding=0 cellspacing=0 border=0>
+            <tr>
+              <td><br></td>
+            </tr>
+            <tr>
+              <td>
+<pre class="sourceHeading">             Branch data     Line data    Source code</pre>
+<pre class="source">
+<span id="L1"><span class="lineNum">       1</span>                 :             : #include &quot;app/model/MediaFileMetadata.h&quot;</span>
+<span id="L2"><span class="lineNum">       2</span>                 :             : </span>
+<span id="L3"><span class="lineNum">       3</span>                 :             : namespace App {</span>
+<span id="L4"><span class="lineNum">       4</span>                 :             : </span>
+<span id="L5"><span class="lineNum">       5</span>                 :<span class="tlaGNC tlaBgGNC">         518 : MediaFileMetadata::MediaFileMetadata() </span></span>
+<span id="L6"><span class="lineNum">       6</span>                 :<span class="tlaGNC">         518 :     : id_(-1), duration_(0), mediaType_(CustomMediaType::Unknown) {</span></span>
+<span id="L7"><span class="lineNum">       7</span>                 :<span class="tlaGNC">         518 : }</span></span>
+<span id="L8"><span class="lineNum">       8</span>                 :             : </span>
+<span id="L9"><span class="lineNum">       9</span>                 :<span class="tlaGNC">          59 : MediaFileMetadata::MediaFileMetadata(const Core::FileDTO&amp; dto) {</span></span>
+<span id="L10"><span class="lineNum">      10</span>                 :<span class="tlaGNC">          59 :     id_ = dto.id;</span></span>
+<span id="L11"><span class="lineNum">      11</span>         [<span class="tlaGBC" title="Branch 0 was taken 59 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          59 :     filePath_ = dto.filePath;</span></span>
+<span id="L12"><span class="lineNum">      12</span>                 :             :     </span>
+<span id="L13"><span class="lineNum">      13</span>                 :             :     // Determine the display name</span>
+<span id="L14"><span class="lineNum">      14</span>         [<span class="tlaGBC" title="Branch 0 was taken 47 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 12 times"> + </span>]:<span class="tlaGNC">          59 :     if (!dto.metadata.title.empty()) {</span></span>
+<span id="L15"><span class="lineNum">      15</span>         [<span class="tlaGBC" title="Branch 0 was taken 47 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          47 :         title_ = dto.metadata.title;</span></span>
+<span id="L16"><span class="lineNum">      16</span>                 :             :     } else {</span>
+<span id="L17"><span class="lineNum">      17</span>                 :             :         // Fallback to filename if title is empty</span>
+<span id="L18"><span class="lineNum">      18</span>         [<span class="tlaGBC" title="Branch 0 was taken 7 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">          12 :         if (!dto.fileName.empty()) {</span></span>
+<span id="L19"><span class="lineNum">      19</span>         [<span class="tlaGBC" title="Branch 0 was taken 7 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           7 :             title_ = dto.fileName;</span></span>
+<span id="L20"><span class="lineNum">      20</span>                 :             :         } else {</span>
+<span id="L21"><span class="lineNum">      21</span>                 :<span class="tlaGNC">           5 :             size_t lastSlash = filePath_.find_last_of(&quot;/\\&quot;);</span></span>
+<span id="L22"><span class="lineNum">      22</span>         [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           5 :             if (lastSlash != std::string::npos) {</span></span>
+<span id="L23"><span class="lineNum">      23</span>         [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           5 :                 title_ = filePath_.substr(lastSlash + 1);</span></span>
+<span id="L24"><span class="lineNum">      24</span>                 :             :             } else {</span>
+<span id="L25"><span class="lineNum">      25</span>         [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span>]:<span class="tlaUNC tlaBgUNC">           0 :                 title_ = filePath_;</span></span>
+<span id="L26"><span class="lineNum">      26</span>                 :             :             }</span>
+<span id="L27"><span class="lineNum">      27</span>                 :             :         }</span>
+<span id="L28"><span class="lineNum">      28</span>                 :             :     }</span>
+<span id="L29"><span class="lineNum">      29</span>                 :             : </span>
+<span id="L30"><span class="lineNum">      30</span>         [<span class="tlaGBC" title="Branch 0 was taken 59 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC tlaBgGNC">          59 :     artist_ = dto.metadata.artist;</span></span>
+<span id="L31"><span class="lineNum">      31</span>         [<span class="tlaGBC" title="Branch 0 was taken 59 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          59 :     album_ = dto.metadata.album;</span></span>
+<span id="L32"><span class="lineNum">      32</span>         [<span class="tlaGBC" title="Branch 0 was taken 59 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          59 :     genre_ = dto.metadata.genre;</span></span>
+<span id="L33"><span class="lineNum">      33</span>                 :<span class="tlaGNC">          59 :     duration_ = dto.metadata.durationSeconds;</span></span>
+<span id="L34"><span class="lineNum">      34</span>                 :             :     </span>
+<span id="L35"><span class="lineNum">      35</span>      [<span class="tlaGBC" title="Branch 0 was taken 49 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 5 times"> + </span>]:<span class="tlaGNC">          59 :     switch (dto.type) {</span></span>
+<span id="L36"><span class="lineNum">      36</span>                 :<span class="tlaGNC">          49 :         case Core::MediaType::AUDIO: mediaType_ = CustomMediaType::Audio; break;</span></span>
+<span id="L37"><span class="lineNum">      37</span>                 :<span class="tlaGNC">           5 :         case Core::MediaType::VIDEO: mediaType_ = CustomMediaType::Video; break;</span></span>
+<span id="L38"><span class="lineNum">      38</span>                 :<span class="tlaGNC">           5 :         default: mediaType_ = CustomMediaType::Unknown; break;</span></span>
+<span id="L39"><span class="lineNum">      39</span>                 :             :     }</span>
+<span id="L40"><span class="lineNum">      40</span>                 :<span class="tlaGNC">          59 : }</span></span>
+<span id="L41"><span class="lineNum">      41</span>                 :             : </span>
+<span id="L42"><span class="lineNum">      42</span>                 :<span class="tlaGNC">          52 : Core::FileDTO MediaFileMetadata::toFileDTO() const {</span></span>
+<span id="L43"><span class="lineNum">      43</span>                 :<span class="tlaGNC">          52 :     Core::FileDTO dto;</span></span>
+<span id="L44"><span class="lineNum">      44</span>                 :<span class="tlaGNC">          52 :     dto.id = id_;</span></span>
+<span id="L45"><span class="lineNum">      45</span>         [<span class="tlaGBC" title="Branch 0 was taken 52 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          52 :     dto.filePath = filePath_;</span></span>
+<span id="L46"><span class="lineNum">      46</span>                 :             :     </span>
+<span id="L47"><span class="lineNum">      47</span>                 :             :     // Infer filename from path</span>
+<span id="L48"><span class="lineNum">      48</span>                 :<span class="tlaGNC">          52 :     size_t lastSlash = filePath_.find_last_of(&quot;/\\&quot;);</span></span>
+<span id="L49"><span class="lineNum">      49</span>         [<span class="tlaGBC" title="Branch 0 was taken 46 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 6 times"> + </span>]:<span class="tlaGNC">          52 :     if (lastSlash != std::string::npos) {</span></span>
+<span id="L50"><span class="lineNum">      50</span>         [<span class="tlaGBC" title="Branch 0 was taken 46 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          46 :         dto.fileName = filePath_.substr(lastSlash + 1);</span></span>
+<span id="L51"><span class="lineNum">      51</span>                 :             :     } else {</span>
+<span id="L52"><span class="lineNum">      52</span>         [<span class="tlaGBC" title="Branch 0 was taken 6 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           6 :         dto.fileName = filePath_;</span></span>
+<span id="L53"><span class="lineNum">      53</span>                 :             :     }</span>
+<span id="L54"><span class="lineNum">      54</span>                 :             : </span>
+<span id="L55"><span class="lineNum">      55</span>      [<span class="tlaGBC" title="Branch 0 was taken 35 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 12 times"> + </span>]:<span class="tlaGNC">          52 :     switch (mediaType_) {</span></span>
+<span id="L56"><span class="lineNum">      56</span>                 :<span class="tlaGNC">          35 :         case CustomMediaType::Audio: dto.type = Core::MediaType::AUDIO; break;</span></span>
+<span id="L57"><span class="lineNum">      57</span>                 :<span class="tlaGNC">           5 :         case CustomMediaType::Video: dto.type = Core::MediaType::VIDEO; break;</span></span>
+<span id="L58"><span class="lineNum">      58</span>                 :<span class="tlaGNC">          12 :         default: dto.type = Core::MediaType::UNKNOWN; break;</span></span>
+<span id="L59"><span class="lineNum">      59</span>                 :             :     }</span>
+<span id="L60"><span class="lineNum">      60</span>                 :             : </span>
+<span id="L61"><span class="lineNum">      61</span>         [<span class="tlaGBC" title="Branch 0 was taken 52 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          52 :     dto.metadata.title = title_;</span></span>
+<span id="L62"><span class="lineNum">      62</span>         [<span class="tlaGBC" title="Branch 0 was taken 52 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          52 :     dto.metadata.artist = artist_;</span></span>
+<span id="L63"><span class="lineNum">      63</span>         [<span class="tlaGBC" title="Branch 0 was taken 52 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          52 :     dto.metadata.album = album_;</span></span>
+<span id="L64"><span class="lineNum">      64</span>         [<span class="tlaGBC" title="Branch 0 was taken 52 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          52 :     dto.metadata.genre = genre_;</span></span>
+<span id="L65"><span class="lineNum">      65</span>                 :<span class="tlaGNC">          52 :     dto.metadata.durationSeconds = duration_;</span></span>
+<span id="L66"><span class="lineNum">      66</span>                 :             : </span>
+<span id="L67"><span class="lineNum">      67</span>                 :<span class="tlaGNC">          52 :     return dto;</span></span>
+<span id="L68"><span class="lineNum">      68</span>                 :<span class="tlaUNC tlaBgUNC">           0 : }</span></span>
+<span id="L69"><span class="lineNum">      69</span>                 :             : </span>
+<span id="L70"><span class="lineNum">      70</span>                 :             : } // namespace App</span>
+        </pre>
+              </td>
+            </tr>
+          </table>
+          <br>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com//linux-test-project/lcov" target="_parent">LCOV version 2.0-1</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>

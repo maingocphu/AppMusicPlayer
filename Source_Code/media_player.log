@@ -1,0 +1,297 @@
+[2026-02-10 15:27:42][INFO]=== Application Starting ===
+[2026-02-10 15:27:42][INFO]AppCentralController created (default)
+[2026-02-10 15:27:42][INFO]=== Initializing Application ===
+[2026-02-10 15:27:42][DEBUG]initializeServices: Starting...
+[2026-02-10 15:27:42][DEBUG]initializeServices: Creating FileSystemService...
+[2026-02-10 15:27:42][INFO]FileScanner initialized
+[2026-02-10 15:27:42][INFO]USBMonitor initialized
+[2026-02-10 15:27:42][INFO]FileSystemService initialized (Facade pattern)
+[2026-02-10 15:27:42][INFO]USB monitoring started: /media (poll: 3000ms)
+[2026-02-10 15:27:42][DEBUG]initializeServices: Creating TaglibMetadata...
+[2026-02-10 15:27:42][INFO]TaglibMetadata initialized
+[2026-02-10 15:27:42][DEBUG]initializeServices: Creating AudioEngine...
+[2026-02-10 15:27:42][INFO]AudioEngine created
+[2026-02-10 15:27:42][DEBUG]initializeServices: Creating UARTSerialManager...
+[2026-02-10 15:27:42][INFO]UARTSerialManager created (Text Protocol)
+[2026-02-10 15:27:42][DEBUG]initializeServices: Creating PersistenceService...
+[2026-02-10 15:27:42][INFO]PersistenceService created
+[2026-02-10 15:27:42][DEBUG]initializeServices: Initializing PersistenceService...
+[2026-02-10 15:27:42][DEBUG]USB monitor thread started
+[2026-02-10 15:27:42][INFO]PersistenceService initialized. Data dir: data/, Next playlist ID: 12
+[2026-02-10 15:27:42][DEBUG]initializeServices: Creating PlaylistManager...
+[2026-02-10 15:27:42][INFO]PlaylistManager created
+[2026-02-10 15:27:42][INFO]Loaded 6 playlists
+[2026-02-10 15:27:42][DEBUG]History loaded: 69 items
+[2026-02-10 15:27:42][DEBUG]Favorites loaded: 7 items
+[2026-02-10 15:27:42][INFO]PlaylistManager initialized with 6 playlists, 69 history items, 7 favorites
+[2026-02-10 15:27:42][DEBUG]initializeServices: Creating TextureService...
+[2026-02-10 15:27:42][INFO]TextureService created
+[2026-02-10 15:27:42][INFO]TextureService initialized
+[2026-02-10 15:27:42][DEBUG]initializeServices: Done!
+[2026-02-10 15:27:42][DEBUG]initializeModels: Starting...
+[2026-02-10 15:27:42][INFO]MediaLibraryModel created
+[2026-02-10 15:27:42][DEBUG]initializeModels: Done!
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Starting...
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Creating HistoryManager...
+[2026-02-10 15:27:42][DEBUG]History loaded: 69 items
+[2026-02-10 15:27:42][INFO]HistoryManager loaded 69 items
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Creating PlaybackController...
+[2026-02-10 15:27:42][INFO]PlaybackController created
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Initializing PlaybackController...
+[2026-02-10 15:27:42][DEBUG]AudioEngine: Initializing SDL Audio...
+[2026-02-10 15:27:42][INFO]USB connected: CDROM (/media/phadming/CDROM) [NEW]
+[2026-02-10 15:27:42][INFO]Controller received USB Connect: CDROM
+[2026-02-10 15:27:42][INFO]USB connected: Ubuntu 24.04.3 LTS amd64 (/media/phadming/Ubuntu 24.04.3 LTS amd64) [NEW]
+[2026-02-10 15:27:42][INFO]Controller received USB Connect: Ubuntu 24.04.3 LTS amd64
+[2026-02-10 15:27:42][DEBUG]AudioEngine: SDL Audio subsystem OK
+[2026-02-10 15:27:42][DEBUG]AudioEngine: Opening audio device...
+[2026-02-10 15:27:42][DEBUG]AudioEngine: Audio device opened OK
+[2026-02-10 15:27:42][INFO]SDL2 Audio initialized successfully (44100Hz, 2ch, 2048 buffer)
+[2026-02-10 15:27:42][INFO]PlaybackController initialized
+[2026-02-10 15:27:42][DEBUG]initializeControllers: PlaybackController OK!
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Creating QueueController...
+[2026-02-10 15:27:42][INFO]QueueController created
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Creating LibraryController...
+[2026-02-10 15:27:42][INFO]LibraryController created
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Creating SystemController...
+[2026-02-10 15:27:42][DEBUG]Loaded playback states: 0
+[2026-02-10 15:27:42][INFO]SystemController created
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Creating PlaylistController...
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Creating VideoRenderController...
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Creating HardwareController...
+[2026-02-10 15:27:42][INFO]HardwareController created
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Trying to connect hardware...
+[2026-02-10 15:27:42][ERROR]Serial port does not exist: /dev/ttyACM0
+[2026-02-10 15:27:42][ERROR]Failed to connect to serial port: /dev/ttyACM0
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Hardware not connected (OK)
+[2026-02-10 15:27:42][DEBUG]initializeControllers: Done!
+[2026-02-10 15:27:42][DEBUG]Connecting callbacks...
+[2026-02-10 15:27:42][DEBUG]Callbacks connected
+[2026-02-10 15:27:42][DEBUG]Settings loaded
+[2026-02-10 15:27:42][INFO]Restoring state from: /home/phadming/Music
+[2026-02-10 15:27:42][DEBUG]Volume set to: 31%
+[2026-02-10 15:27:42][DEBUG]notifyViewUpdate called, callback set: NO
+[2026-02-10 15:27:42][INFO]Repeat mode set to: 0
+[2026-02-10 15:27:42][DEBUG]notifyViewUpdate called, callback set: NO
+[2026-02-10 15:27:43][DEBUG]Subdirectories found: 1
+[2026-02-10 15:27:43][DEBUG]Triggering Recursive Scan for: /home/phadming/Music
+[2026-02-10 15:27:43][DEBUG]Async scan started for: /home/phadming/Music
+[2026-02-10 15:27:43][INFO]Application state restored
+[2026-02-10 15:27:43][INFO]=== Application Initialized Successfully ===
+[2026-02-10 15:27:43][INFO]MainWindow created
+[2026-02-10 15:27:43][INFO]=== Initializing Main Window ===
+[2026-02-10 15:27:43][INFO]Scanning: /home/phadming/Music
+[2026-02-10 15:27:43][INFO]Scanning directory: /home/phadming/Music (recursive: true)
+[2026-02-10 15:27:43][INFO]Scan complete: 137 media files found
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Dusk Till Dawn by Zayn, Sia
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Perfect by Ed Sheeran
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Faded by Alan Walker
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Why Not Me? by Enrique Iglesias
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Beautiful In White by Shane Filan
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: We Can'T Be Friends (Wait For Your Love) by Ariana Grande
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Daylight by David Kushner
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Nothing's Gonna Change My Love For You by Westlife
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Thank U, Next by Ariana Grande
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Attention by Charlie Puth
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: bittersweet by Madison Beer
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: ALL EYES ON US (REMIX) by ANH TRAI "SAY HI", BigDaddy, OgeNus, B Ray, Phúc Du, Hustlang Robber, RIO, Khoi Vu, Lohan, Bùi Duy Ngọc, Dillan Hoàng Phan, Ryn Lee, Hải Nam, Jaysonlei, CODYNAMVO, Phạm Đình Thái Ngân, Karik, Vũ Cát Tường, Gill, Tez, buitruonglinh, OTIS, Negav, Mason Nguyen, Sơn.K, CONGB, Jey B, Ngô Kiến Huy, VƯƠNG BÌNH, Nhâm Phương Nam, Đỗ Nam Sơn
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: That Girl by Olly Murs
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Messy (From F1® The Movie) by ROSÉ
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: I Love You 3000 by 
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Everything by M2M
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Kings & Queens by Ava Max
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: We Don'T Talk Anymore (Feat. Selena Gomez) by Charlie Puth
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Ojos Tristes by Selena Gomez, benny blanco, The Marías
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Havana by Camila Cabello feat. Young Thug
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Maps by Maroon 5
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Zen by JENNIE
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Die With A Smile by Lady Gaga, Bruno Mars
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: The Fate of Ophelia by Taylor Swift
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Espresso by Sabrina Carpenter
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Sugar by Maroon 5
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: As Long As You Love Me by Backstreet Boys
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Gabriela by KATSEYE
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: My Heart Will Go On (Love Theme from Titanic) by Céline Dion
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Apt. by ROSÉ & Bruno Mars
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Payphone by Maroon 5, Wiz Khalifa
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: From The Start by 
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: I Do by 911
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Boyfriend by Ariana Grande, Social House
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Let Me Down Slowly by Alec Benjamin
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Nhường Lại Nỗi Đau (Lofi) by Ngân Ngân, Ducth Music
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: A Thousand Years by christina perri
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Love Yourself by Justin Bieber
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Làm Gì Phải Hốt by Hoàng Thùy Linh, JustaTee & Đen
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Anh Đã Làm Gì Đâu (Feat. Nhật Hoàng & Thùy Chi) by RAP VIỆT
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Ngày Khác Lạ by Den, DJ Giang Phạm, Triple D
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Anh Đã Chờ Rất Lâu by Sixkie Dawgz
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: NOLOVENOLIFE by HIEUTHUHAI
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: She Neva Knows (Original Version)  by JustaTee
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Gái Độc Thân by tlinh
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: bé ơi từ từ by Wren Evans, itsnk
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: NGÂY THER by kidsai, VSTRA, WHENITSASUNNIDAY
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Tay To by Rapital feat. RPT MCK, RPT PhongKhin
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: ĐỔI TƯ THẾ by Bình Gold,Andree Right Hand
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Anh Muốn Nhìn Thấy Em by The Wind, Dangrangto
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Crying Over You by JustaTee & Binz
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Sài Gòn Ơi by Obito & Shiki
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Thu Cuối by 
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Hà Nội by Obito, Shiki & VSTRA
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Thiêu Thân by B Ray & Sofia & Châu Đăng Khoa
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Đầu Đường Xó Chợ by Obito, Shiki & Lăng LD
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Vị Nhà by Đen
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Chơi Như Tụi Mỹ by Andree Right Hand
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: 2am (Feat. Bigdaddy) by JustaTee
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Em Iu by Wxrdie, Bình Gold, 2Pillz, Andree
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Hoàn Hảo by B Ray
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Tim Anh Ghen by Wxrdie, Dangrangto, TeuYungBoy, LVK
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: We Don't Know Everything by Seachains
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Trở Về by Wxrdie, Justatee
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Tại Vì Sao by RPT MCK
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: TETVOVEN by Wxrdie, Andree Right Hand, Machiot
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Nhiều Hơn by Low G
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Dân Chơi Sao Phải Khóc by Andree Right Hand, RHYDER, WOKEUP
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Khi Cơn Mơ Dần Phai (Feat. Tez & Myra Trần) by RAP VIỆT
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Ghé Qua by PC, Dick & tofutns
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Thương by Karik, Uyên Pím
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Bước Za Đi Xa by Wxrdie
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Tán Gái 505 by Low G
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Do For Love by AMee, B Ray
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: TRÌNH by HIEUTHUHAI
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Nghe Như Tình Yêu by HIEUTHUHAI
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Blue Tequila by Táo
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Công Ty 4 by Andree Right Hand
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Anh Là Ai? (Feat. Dick, Dt & Umie) by RAP VIỆT
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Nói Dối by Ronboogz
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Dân Chơi Xóm (Feat. Rpt Mck & Justatee) by RAP VIỆT
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: In Love by Low G, JustaTee
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Lối Sống by Wxrdie
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Chỉ Một Đêm Nữa Thôi by RPT MCK
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Hẹn Gặp Em Dưới Ánh Trăng by MANBO, HIEUTHUHAI, HURRYKNG
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Tình Nhân Ơi by Superbrothers, Orange, Binz
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Trăng Hoa Mây Mưa by Bình Gold
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Không Phải Gu by HIEUTHUHAI, B Ray, Tage
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: 0 Ai Nghĩ by Wxrdie
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Love Game by Low G, tlinh
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Già Cùng Nhau Là Được by Tùng TeA, PC & TaynguyenSound
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: PHÓNG ZÌN ZÌN by tlinh, Low G
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: HOP ON DA SHOW by tlinh, Low G
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Exit Sign by HIEUTHUHAI, marzuz
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Một Nửa Sự Thật by 24k.Right, Ngắn, Hipz
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Khi 22 by Ricky Star & Blacka
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Simple Love by Obito, Seachains
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: TIÊC CHO EM by RHYDER
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Lướt Trên Con Sóng (Feat. Dangrangto) by RAP VIỆT
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Qua Từng Khung Hình (Feat. Hustlang Robber & Ngắn) by RAP VIỆT
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Nấu Ăn Cho Em by Đen
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: MOIEM by Dangrangto, DONAL
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: 3 Bích by Pháp Kiều, tlinh
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: An Thần by Low G, Thắng
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Đó Chẳng Phải Lý Do Nữa 1 by Xám
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Chìm Sâu by RPT MCK
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Anh Đã Ổn Hơn by RPT MCK
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Cơn Mưa Cuối by JustaTee & Binz
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: ngủ một mình by HIEUTHUHAI, Negav, Kewtiie
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: ADAMN by Bình Gold
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Nụ Hôn Bisou by Lãng
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Walk (Feat. Hurrykng, Hieuthuhai, Negav, Pháp Kiều & Isaac) by ANH TRAI SAY HI
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Panorama by Richie D. ICY & Obito
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: À Lôi by Double2T, Masew
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Việc lớn by Đen, Dòng Thời Gian
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Ngựa Ô by Dangrangto, TeuYungBoy, DONAL
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Phía Sau Em by Kay Trần, Binz
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Đánh Đổi by Obito, Shiki & RPT MCK
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Chịu Cách Mình Nói Thua by RHYDER, Coolkid, BAN
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Ex's Hate Me by B Ray, Masew, AMee
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Bạn Đời (Feat. Gducky) by Karik
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: tốt cho anh by Dangrangto, Donal
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Mot Nha by Da LAB
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: 10 Ngàn Năm by PC
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Anh Đã Lớn Hơn Thế Nhiều by Dick, Michelle Ngn
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Tấm lòng cửu long by Ricky Star
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: CHỜ MỘT NGƯỜI by RAP VIỆT,Gill,Captain (Rap)
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Phóng Đổ Tim Em by Wren Evans, itsnk
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Khi Mà 1 by Ronboogz
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Ừ Thì Chia Tay by CAPTAIN BOY feat. RHYDER;Dũng D.x
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Simp Gái 808 by Low G
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Phong by 
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Rhymastic - Nến Và Hoa (Official Audio) by 
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Xin Anh Đừng by JustaTee, LK & Emily
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: Đâu Phải Vợ Anh  (Feat. Dangrangto) by RAP VIỆT
+[2026-02-10 15:27:43][DEBUG]Extracted metadata for: 2GOILAYS by DMT, Dangrangto, TeuYungBoy
+[2026-02-10 15:27:43][WARNING]TagLib could not open file or found no tag: /home/phadming/Music/Music/Video/Download (2).mp4
+[2026-02-10 15:27:43][DEBUG]FFmpeg: Opening input: /home/phadming/Music/Music/Video/Download (2).mp4
+[2026-02-10 15:27:43][DEBUG]FFmpeg: Duration found: 20s
+[2026-02-10 15:27:43][DEBUG]Building Folder Tree from 137 songs
+[2026-02-10 15:27:43][DEBUG]Folder Tree Built. Root children: 1
+[2026-02-10 15:27:43][INFO]MediaLibraryModel set 137 songs
+[2026-02-10 15:27:43][DEBUG]notifyViewUpdate called, callback set: NO
+[2026-02-10 15:27:43][INFO]Scan complete: 137 songs
+[2026-02-10 15:27:43][INFO]Scan complete. Songs: 137
+[2026-02-10 15:27:44][DEBUG]SDL2 initialized
+[2026-02-10 15:27:44][DEBUG]OpenGL context created
+[2026-02-10 15:27:44][INFO]FontAwesome icons loaded successfully
+[2026-02-10 15:27:44][DEBUG]ImGui initialized with custom fonts
+[2026-02-10 15:27:44][INFO]LibraryWindow created (Base Refactored)
+[2026-02-10 15:27:44][INFO]PlaylistWindow created
+[2026-02-10 15:27:44][INFO]HistoryWindow created
+[2026-02-10 15:27:44][DEBUG]USBWindow created (Base Refactored)
+[2026-02-10 15:27:44][INFO]PlayerControlBar created
+[2026-02-10 15:27:44][INFO]MetadataWindow created
+[2026-02-10 15:27:44][INFO]QueueWindow created
+[2026-02-10 15:27:44][DEBUG]NotificationPopup created
+[2026-02-10 15:27:44][DEBUG]Panels initialized
+[2026-02-10 15:27:44][DEBUG]Modern dark theme applied
+[2026-02-10 15:27:44][INFO]=== Main Window Initialized ===
+[2026-02-10 15:27:44][INFO]Starting main loop
+[2026-02-10 15:27:49][INFO]Main loop ended
+[2026-02-10 15:27:49][INFO]Shutting down...
+[2026-02-10 15:27:49][INFO]Shutting down MainWindow
+[2026-02-10 15:27:49][INFO]LibraryWindow destroyed
+[2026-02-10 15:27:49][INFO]PlayerControlBar destroyed
+[2026-02-10 15:27:49][INFO]MetadataWindow destroyed
+[2026-02-10 15:27:49][INFO]QueueWindow destroyed
+[2026-02-10 15:27:49][INFO]PlaylistWindow destroyed
+[2026-02-10 15:27:50][INFO]MainWindow destroyed
+[2026-02-10 15:27:50][DEBUG]USBWindow destroyed
+[2026-02-10 15:27:50][INFO]HistoryWindow destroyed
+[2026-02-10 15:27:50][INFO]=== Shutting Down Application ===
+[2026-02-10 15:27:50][INFO]Settings saved
+[2026-02-10 15:27:50][INFO]Application state saved.
+[2026-02-10 15:27:50][DEBUG]USB monitor thread exiting
+[2026-02-10 15:27:50][INFO]USB monitoring stopped
+[2026-02-10 15:27:50][INFO]Stopped listening on serial port
+[2026-02-10 15:27:50][INFO]Stopped listening on serial port
+[2026-02-10 15:27:50][INFO]Disconnected from serial port
+[2026-02-10 15:27:50][INFO]SDL2 Audio shutdown complete
+[2026-02-10 15:27:50][INFO]=== Application Shutdown Complete ===
+[2026-02-10 15:27:50][INFO]=== Shutting Down Application ===
+[2026-02-10 15:27:50][INFO]Settings saved
+[2026-02-10 15:27:50][INFO]Application state saved.
+[2026-02-10 15:27:50][INFO]Stopped listening on serial port
+[2026-02-10 15:27:50][INFO]Stopped listening on serial port
+[2026-02-10 15:27:50][INFO]Disconnected from serial port
+[2026-02-10 15:27:50][INFO]=== Application Shutdown Complete ===
+[2026-02-10 15:27:50][INFO]AppCentralController destroyed
+[2026-02-10 15:27:50][INFO]Stopped listening on serial port
+[2026-02-10 15:27:50][INFO]Stopped listening on serial port
+[2026-02-10 15:27:50][INFO]Disconnected from serial port
+[2026-02-10 15:27:50][INFO]HardwareController destroyed
+[2026-02-10 15:27:50][DEBUG]Saved playback states: 0
+[2026-02-10 15:27:50][INFO]SystemController destroyed
+[2026-02-10 15:27:50][INFO]LibraryController destroyed
+[2026-02-10 15:27:50][INFO]QueueController destroyed
+[2026-02-10 15:27:50][INFO]PlaybackController destroyed
+[2026-02-10 15:27:50][INFO]HistoryManager destroyed
+[2026-02-10 15:27:50][INFO]MediaLibraryModel destroyed
+[2026-02-10 15:27:50][INFO]PlaylistManager destroyed
+[2026-02-10 15:27:50][INFO]PersistenceService destroyed
+[2026-02-10 15:27:50][INFO]Stopped listening on serial port
+[2026-02-10 15:27:50][INFO]Disconnected from serial port
+[2026-02-10 15:27:50][INFO]UARTSerialManager destroyed
+[2026-02-10 15:27:50][INFO]TextureService destroyed
+[2026-02-10 15:27:50][INFO]AudioEngine destroyed
+[2026-02-10 15:27:50][INFO]TaglibMetadata destroyed
+[2026-02-10 15:27:50][INFO]FileSystemService destroyed
+[2026-02-10 15:27:50][INFO]USBMonitor destroyed
+[2026-02-10 15:27:50][INFO]=== Application Exited ===

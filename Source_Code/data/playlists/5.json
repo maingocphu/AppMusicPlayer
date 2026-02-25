@@ -1,0 +1,16 @@
+{
+  "id": 5,
+  "name": "Low G Playlist",
+  "createdAt": "2026-02-05T09:36:08",
+  "updatedAt": "2026-02-05T09:36:08",
+  "songs": [
+    { "id": 66, "filePath": "/home/phadming/Music/Music/Rap/Nhiều Hơn.mp3", "fileName": "Nhiều Hơn.mp3", "title": "Nhiều Hơn", "artist": "Low G", "album": "NhacCuaTui.com", "duration": 185 },
+    { "id": 72, "filePath": "/home/phadming/Music/Music/Rap/Tán Gái 505.mp3", "fileName": "Tán Gái 505.mp3", "title": "Tán Gái 505", "artist": "Low G", "album": "NhacCuaTui.com", "duration": 155 },
+    { "id": 81, "filePath": "/home/phadming/Music/Music/Rap/In Love.mp3", "fileName": "In Love.mp3", "title": "In Love", "artist": "Low G, JustaTee", "album": "NhacCuaTui.com", "duration": 200 },
+    { "id": 89, "filePath": "/home/phadming/Music/Music/Rap/Love Game.mp3", "fileName": "Love Game.mp3", "title": "Love Game", "artist": "Low G, tlinh", "album": "NhacCuaTui.com", "duration": 199 },
+    { "id": 91, "filePath": "/home/phadming/Music/Music/Rap/PHÓNG ZÌN ZÌN.mp3", "fileName": "PHÓNG ZÌN ZÌN.mp3", "title": "PHÓNG ZÌN ZÌN", "artist": "tlinh, Low G", "album": "NhacCuaTui.com", "duration": 203 },
+    { "id": 92, "filePath": "/home/phadming/Music/Music/Rap/HOP ON DA SHOW.mp3", "fileName": "HOP ON DA SHOW.mp3", "title": "HOP ON DA SHOW", "artist": "tlinh, Low G", "album": "NhacCuaTui.com", "duration": 175 },
+    { "id": 103, "filePath": "/home/phadming/Music/Music/Rap/An Thần.mp3", "fileName": "An Thần.mp3", "title": "An Thần", "artist": "Low G, Thắng", "album": "NhacCuaTui.com", "duration": 174 },
+    { "id": 130, "filePath": "/home/phadming/Music/Music/Rap/Simp Gái 808.mp3", "fileName": "Simp Gái 808.mp3", "title": "Simp Gái 808", "artist": "Low G", "album": "NhacCuaTui.com", "duration": 161 }
+  ]
+}

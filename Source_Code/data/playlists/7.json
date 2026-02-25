@@ -1,0 +1,14 @@
+{
+  "id": 7,
+  "name": "B Ray Playlist",
+  "createdAt": "2026-02-05T09:37:39",
+  "updatedAt": "2026-02-05T09:37:39",
+  "songs": [
+    { "id": 11, "filePath": "/home/phadming/Music/Music/Music/ALL EYES ON US (REMIX).mp3", "fileName": "ALL EYES ON US (REMIX).mp3", "title": "ALL EYES ON US (REMIX)", "artist": "ANH TRAI \"SAY HI\", BigDaddy, OgeNus, B Ray, Phúc Du, Hustlang Robber, RIO, Khoi Vu, Lohan, Bùi Duy Ngọc, Dillan Hoàng Phan, Ryn Lee, Hải Nam, Jaysonlei, CODYNAMVO, Phạm Đình Thái Ngân, Karik, Vũ Cát Tường, Gill, Tez, buitruonglinh, OTIS, Negav, Mason Nguyen, Sơn.K, CONGB, Jey B, Ngô Kiến Huy, VƯƠNG BÌNH, Nhâm Phương Nam, Đỗ Nam Sơn", "album": "NhacCuaTui.com", "duration": 192 },
+    { "id": 54, "filePath": "/home/phadming/Music/Music/Rap/Thiêu Thân.mp3", "fileName": "Thiêu Thân.mp3", "title": "Thiêu Thân", "artist": "B Ray & Sofia & Châu Đăng Khoa", "album": "Thiêu Thân", "duration": 199 },
+    { "id": 60, "filePath": "/home/phadming/Music/Music/Rap/Hoàn Hảo.mp3", "fileName": "Hoàn Hảo.mp3", "title": "Hoàn Hảo", "artist": "B Ray", "album": "Hoàn Hảo", "duration": 219 },
+    { "id": 73, "filePath": "/home/phadming/Music/Music/Rap/Do For Love.mp3", "fileName": "Do For Love.mp3", "title": "Do For Love", "artist": "AMee, B Ray", "album": "Do For Love (Single)", "duration": 189 },
+    { "id": 87, "filePath": "/home/phadming/Music/Music/Rap/Không Phải Gu.mp3", "fileName": "Không Phải Gu.mp3", "title": "Không Phải Gu", "artist": "HIEUTHUHAI, B Ray, Tage", "album": "NhacCuaTui.com", "duration": 201 },
+    { "id": 119, "filePath": "/home/phadming/Music/Music/Rap/Ex's Hate Me.mp3", "fileName": "Ex's Hate Me.mp3", "title": "Ex's Hate Me", "artist": "B Ray, Masew, AMee", "album": "Ex's Hate Me (Single)", "duration": 231 }
+  ]
+}

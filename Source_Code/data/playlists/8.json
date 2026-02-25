@@ -1,0 +1,12 @@
+{
+  "id": 8,
+  "name": "Bình Gold Playlist",
+  "createdAt": "2026-02-05T09:37:55",
+  "updatedAt": "2026-02-05T09:37:55",
+  "songs": [
+    { "id": 48, "filePath": "/home/phadming/Music/Music/Rap/ĐỔI TƯ THẾ.mp3", "fileName": "ĐỔI TƯ THẾ.mp3", "title": "ĐỔI TƯ THẾ", "artist": "Bình Gold,Andree Right Hand", "album": "NhacCuaTui.com", "duration": 227 },
+    { "id": 59, "filePath": "/home/phadming/Music/Music/Rap/Em Iu.mp3", "fileName": "Em Iu.mp3", "title": "Em Iu", "artist": "Wxrdie, Bình Gold, 2Pillz, Andree", "album": "NhacCuaTui.com", "duration": 180 },
+    { "id": 86, "filePath": "/home/phadming/Music/Music/Rap/Trăng Hoa Mây Mưa.mp3", "fileName": "Trăng Hoa Mây Mưa.mp3", "title": "Trăng Hoa Mây Mưa", "artist": "Bình Gold", "album": "Trăng Hoa Mây Mưa", "duration": 194 },
+    { "id": 109, "filePath": "/home/phadming/Music/Music/Rap/ADAMN.mp3", "fileName": "ADAMN.mp3", "title": "ADAMN", "artist": "Bình Gold", "album": "NhacCuaTui.com", "duration": 223 }
+  ]
+}

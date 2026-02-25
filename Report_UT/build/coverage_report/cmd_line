@@ -1,0 +1,1 @@
+genhtml build/coverage_filtered.info --output-directory build/coverage_report --branch-coverage

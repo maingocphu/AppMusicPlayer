@@ -1,0 +1,4 @@
+expired_source|/song.mp3|100
+persist_source|/song.mp3|55
+s1|song|10
+usb1|/mnt/usb1/test.mp3|0
